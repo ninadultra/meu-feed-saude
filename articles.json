@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:42:14.191913+00:00",
+  "updated_at": "2026-12-08T21:51:06.485009+00:00",
   "total": 1000,
   "articles": [
     {
@@ -9,11 +9,11 @@
       "source": "Maturitas",
       "summary": "",
       "image": null,
-      "published": "2026-12-07T23:41:39.155088+00:00",
+      "published": "2026-12-08T21:50:32.186151+00:00",
       "topics": [
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:41:39.155088+00:00"
+      "fetched_at": "2026-12-08T21:50:32.186151+00:00"
     },
     {
       "id": "27542a9827e868fec89765574434018f",
@@ -22,11 +22,11 @@
       "source": "PubMed",
       "summary": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology · Castelo-Branco C, Kiesel L, Yoldemir T et al.",
       "image": null,
-      "published": "2026-12-07T23:41:29.329962+00:00",
+      "published": "2026-12-08T21:50:22.631006+00:00",
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.330005+00:00"
+      "fetched_at": "2026-12-08T21:50:22.631043+00:00"
     },
     {
       "id": "238d87bed6bab642d1795592a8481a6e",
@@ -35,12 +35,12 @@
       "source": "PubMed",
       "summary": "Journal of ethnopharmacology · Zhang Z, Wang Y, Meng Y et al.",
       "image": null,
-      "published": "2026-12-07T23:41:07.174460+00:00",
+      "published": "2026-12-08T21:50:05.034875+00:00",
       "topics": [
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:07.174512+00:00"
+      "fetched_at": "2026-12-08T21:50:05.034918+00:00"
     },
     {
       "id": "95b3c404fc2e57bf77ab2a0e5296ffb3",
@@ -49,11 +49,11 @@
       "source": "PubMed",
       "summary": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology · Sherif Mohamed M, Farrag A, Bachkangi P",
       "image": null,
-      "published": "2026-12-07T23:40:37.186115+00:00",
+      "published": "2026-12-08T21:49:56.503843+00:00",
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:37.186167+00:00"
+      "fetched_at": "2026-12-08T21:49:56.503887+00:00"
     },
     {
       "id": "6a08213b9de1f368962fe730930a5456",
@@ -62,25 +62,11 @@
       "source": "PubMed",
       "summary": "Clinics in geriatric medicine · Alvarez-Galiana VM, Martinez RC, Montero J",
       "image": null,
-      "published": "2026-12-07T23:40:27.261033+00:00",
+      "published": "2026-12-08T21:49:41.151459+00:00",
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:27.261070+00:00"
-    },
-    {
-      "id": "4cac77e493f3579df8a8bd97a3e113da",
-      "title": "Danggui Liuhuang Tang (DGLHT) alleviates inflammation-driven perimenopausal ovarian dysfunction by inhibiting the TLR4/NF-κB/NLRP3 cascade",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43025719/",
-      "source": "PubMed",
-      "summary": "Journal of ethnopharmacology · Du J, Cheng Y, Liu B et al.",
-      "image": null,
-      "published": "2026-12-07T23:39:54.685806+00:00",
-      "topics": [
-        "Menopausa",
-        "Perimenopausa"
-      ],
-      "fetched_at": "2026-12-07T23:39:54.685864+00:00"
+      "fetched_at": "2026-12-08T21:49:41.151489+00:00"
     },
     {
       "id": "1c3b606f8fa84057de1c55482beedb9f",
@@ -89,25 +75,78 @@
       "source": "PubMed",
       "summary": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology · Yang Q",
       "image": null,
-      "published": "2026-12-07T23:39:51.690211+00:00",
+      "published": "2026-12-08T21:48:28.361377+00:00",
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:39:51.690272+00:00"
+      "fetched_at": "2026-12-08T21:48:28.361420+00:00"
+    },
+    {
+      "id": "f116a3e4c0460be6a9629d449de229e8",
+      "title": "Menopause Symptoms Could Start Earlier Than Most Women Think",
+      "url": "https://menopause.org/press-releases/menopause-symptoms-could-start-earlier-than-most-women-think",
+      "source": "The Menopause Society",
+      "summary": "New study suggests that symptoms typically associated with the menopause transition frequently emerge in the late-reproductive stage, preceding current clinical definitions of perimenopause The post Menopause Symptoms Could Start Earlier Than Most Women Think appeared first on The Menopause Society.",
+      "image": null,
+      "published": "2026-12-08T13:30:00+00:00",
+      "topics": [
+        "Menopausa",
+        "Perimenopausa"
+      ],
+      "fetched_at": "2026-12-08T21:50:42.032431+00:00"
+    },
+    {
+      "id": "933dc00edc8b9fc8d240c00e0c45ca62",
+      "title": "Sexual function and total testosterone in women using the drospirenone 4 mg-only pill: a prospective pilot study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152802/",
+      "source": "PubMed",
+      "summary": "The European journal of contraception & reproductive health care : the official journal of the European Society of Contraception · Guida M, Quercitelli L, Colacurci D et al.",
+      "image": null,
+      "published": "2026-12-08T00:00:00+00:00",
+      "topics": [
+        "Testosterona"
+      ],
+      "fetched_at": "2026-12-08T21:48:28.360035+00:00"
+    },
+    {
+      "id": "b30c7ace0872dc6c5fb5a618235647f1",
+      "title": "Translation and validation of the menopause specific quality of life (MenQOL) scale in indonesian version",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149877/",
+      "source": "PubMed",
+      "summary": "This research evaluated the translation and validation of the Menopause Specific Quality of Life (MenQOL) for women in Indonesia. This study involved 142 women in Indonesia. The MenQOL used Cronbach's alpha and convenience sampling. To evaluated of the test-retest reliability, the intraclass correlation coefficient (ICC) was used in this study. This study was used Exploratory factor analysis (EFA)",
+      "image": null,
+      "published": "2026-12-08T00:00:00+00:00",
+      "topics": [
+        "Menopausa"
+      ],
+      "fetched_at": "2026-12-08T21:49:14.792423+00:00"
+    },
+    {
+      "id": "1ede948ade5e137a523b8fba53aafbf9",
+      "title": "The Menopause Gap in Medicine",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2856294",
+      "source": "JAMA Current Issue",
+      "summary": "Menopause, including its research history and gaps in care, is discussed by JAMA Senior Editor Derek C. Angus, MD, MPH, and Rebecca C. Thurston, PhD, associate dean for women’s health research at the University of Pittsburgh School of Medicine, for this episode of the Healthy Dialogue podcast.",
+      "image": null,
+      "published": "2026-12-08T00:00:00+00:00",
+      "topics": [
+        "Menopausa"
+      ],
+      "fetched_at": "2026-12-08T21:50:39.967693+00:00"
     },
     {
       "id": "d512f2aaa65328b1ed0d31ecc49e4c08",
       "title": "The risk of endometriosis in Brazilian women was not associated with ESR1 polymorphisms rs2234693 and rs9340799",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43146397/",
       "source": "PubMed",
-      "summary": "Endometriosis is a multifactorial, estrogen-dependent disease whose susceptibility is influenced by genetic factors. Polymorphisms in the ESR1 (estrogen receptor alpha) gene, including rs2234693 and rs9340799, have been widely investigated as candidate genetic markers for endometriosis susceptibility; however, previous studies have yielded conflicting results across different populations. An indep",
+      "summary": "BackgroundEndometriosis is a multifactorial, estrogen-dependent disease whose susceptibility is influenced by genetic factors. Polymorphisms in the ESR1 (estrogen receptor alpha) gene, including rs2234693 and rs9340799, have been widely investigated as candidate genetic markers for endometriosis susceptibility; however, previous studies have yielded conflicting results across different populations",
       "image": null,
       "published": "2026-12-07T00:00:00+00:00",
       "topics": [
         "Endometriose",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:38:28.794211+00:00"
+      "fetched_at": "2026-12-08T21:47:39.176754+00:00"
     },
     {
       "id": "1846c57ad8b7dab4b4a7da394f257f59",
@@ -120,20 +159,21 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.794425+00:00"
+      "fetched_at": "2026-12-08T21:47:39.176927+00:00"
     },
     {
       "id": "5a6adcd0afd862218018582f257963ce",
       "title": "Musculoskeletal syndrome of menopause: a useful clinical construct in search of validation",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43146552/",
       "source": "PubMed",
-      "summary": "Climacteric : the journal of the International Menopause Society · Sánchez-Prieto M, Souto V, Avella-Marcos M et al.",
+      "summary": "Musculoskeletal complaints are common during the menopausal transition, and the term musculoskeletal syndrome of menopause (MSM) has been proposed to encompass arthralgia, muscle changes, accelerated bone loss and osteoarthritis-related manifestations. The concept draws attention to musculoskeletal domains often assessed separately, but menopause-specific evidence differs substantially across them",
       "image": null,
       "published": "2026-12-07T00:00:00+00:00",
       "topics": [
-        "Menopausa"
+        "Menopausa",
+        "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:05.268089+00:00"
+      "fetched_at": "2026-12-08T21:49:14.792746+00:00"
     },
     {
       "id": "57d94cbf398f11a1e95c819806fc788b",
@@ -146,7 +186,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:41:40.076884+00:00"
+      "fetched_at": "2026-12-08T21:50:33.350409+00:00"
     },
     {
       "id": "406fcb7b303f4beebb3381fbdf01ca0d",
@@ -159,7 +199,226 @@
       "topics": [
         "Brain Fog"
       ],
-      "fetched_at": "2026-12-07T23:41:58.598822+00:00"
+      "fetched_at": "2026-12-08T21:50:50.937169+00:00"
+    },
+    {
+      "id": "fa9ea3695a8509d1669afb6ac63f3bfb",
+      "title": "Umbilical Endometriosis With a Coexisting Periumbilical Hernia: A Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152048/",
+      "source": "PubMed",
+      "summary": "Cureus · Singh H, Garg A, Garg S",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Endometriose"
+      ],
+      "fetched_at": "2026-12-08T21:50:07.915695+00:00"
+    },
+    {
+      "id": "03c65a34b4a0ab1acbe99cef4a27eaae",
+      "title": "Metabolic Reprogramming and Lactylation in Endometriosis: Molecular Mechanisms and Therapeutic Implications",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149948/",
+      "source": "PubMed",
+      "summary": "Endometriosis (EMs) is a chronic gynecological disorder characterized by ectopic endometrial-like tissue growth, persistent inflammation, pain, and infertility. Increasing evidence indicates that metabolic reprogramming, particularly enhanced glycolysis and lactate accumulation, contributes to lesion persistence and may connect altered metabolism with epigenetic regulation. This review examines th",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Endometriose"
+      ],
+      "fetched_at": "2026-12-08T21:50:09.468097+00:00"
+    },
+    {
+      "id": "702960a888be3479d0953d57ef861d66",
+      "title": "Lactate upregulates NUPR1 transcriptional activation via H3K9la and induces PINK1/Parkin-mediated mitophagy to promote endometriosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148894/",
+      "source": "PubMed",
+      "summary": "The histone lactylation H3K9la-mitophagy regulatory PINK1/Parkin axis represent a crucial molecular mechanism linking metabolic disorders to cellular homeostasis imbalance in endometriosis (EMS). NUPR1 mediated PINK1/Parkin in mitochondria. This study aims to investigate the mechanism by which H3K9la modification of NUPR1 induces PINK1/Parkin-mediated mitophagy in EMS. Endometrial stromal cells (E",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Endometriose"
+      ],
+      "fetched_at": "2026-12-08T21:47:39.175822+00:00"
+    },
+    {
+      "id": "d1d980f36e90ddd92dc5647584b6fa35",
+      "title": "A randomized controlled dietary intervention trial to reduce pain in people with endometriosis: Study design and baseline characteristics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148823/",
+      "source": "PubMed",
+      "summary": "Observational studies suggest an association between a healthy diet and lower risk of endometriosis diagnosis. However, there are few randomized studies of the impact of dietary changes on endometriosis-associated pelvic pain and quality of life (QOL). Therefore, we conducted a randomized controlled trial to compare changes in pelvic pain and QOL between participants following a 12-week dietary in",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Endometriose"
+      ],
+      "fetched_at": "2026-12-08T21:50:09.468478+00:00"
+    },
+    {
+      "id": "1800ccdd64097a5fdb17ec1b10ff09f3",
+      "title": "Predicted target gene dysregulation in ovarian endometriosis: the regulatory impact of hsa-miR-223-3p and hsa-miR-708-5p and their modulation by antagomiRs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147431/",
+      "source": "PubMed",
+      "summary": "Endometriosis is a chronic inflammatory condition where uterine lining-like tissue grows outside the uterus. Dysregulated miRNAs drive diseases like endometriosis by disrupting key gene expression networks. This study investigated hsa-miR-223-3p and hsa-miR-708-5p dysregulation in ovarian endometriosis, predicted target genes (TP53, FOXO1, PTEN, MTSS1), and therapeutic potential through antagomiR-",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Endometriose"
+      ],
+      "fetched_at": "2026-12-08T21:47:39.176608+00:00"
+    },
+    {
+      "id": "09140488f9a962ec9516010f8fd177c7",
+      "title": "Unsupervised Anomaly Detection of Diseases in the Female Pelvis for Real-Time MR Imaging",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149983/",
+      "source": "PubMed",
+      "summary": "To establish a framework for anomaly detection in pelvic MRI that generalizes across heterogeneous acquisition protocols and enables real-time-compatible identification of pathological regions without restriction to predefined disease labels. Two hundred ninety four data sets ( 2820 slices) of exclusively healthy sagittal T2-weighted pelvic scans acquired across a wide range of imaging protocols w",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Endometriose",
+        "Adenomiose"
+      ],
+      "fetched_at": "2026-12-08T21:48:03.077972+00:00"
+    },
+    {
+      "id": "a9b9759e61688ea3dafa8d9e3509128b",
+      "title": "Menstrual health, sex hormones, and quality of life in chronic kidney disease without kidney replacement therapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146452/",
+      "source": "PubMed",
+      "summary": "BackgroundChronic kidney disease (CKD) treated with kidney replacement therapy (KRT) disrupts the hypothalamus-pituitary-ovarian axis altering sex hormones and menstrual health. Whether similar changes occur without KRT is unclear. We aimed to identify the prevalence of menopause and menstrual irregularity in CKD without KRT.MethodsSelf-identified female individuals 18-55 years old with CKD not on",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Menopausa",
+        "Terapia Hormonal",
+        "Estradiol"
+      ],
+      "fetched_at": "2026-12-08T21:49:18.834314+00:00"
+    },
+    {
+      "id": "4766d76231953b698a1f8c68dbc1efb4",
+      "title": "Sex Differences in Treatment Adherence and Healthcare Utilization Among Adults with COMISA and Depression",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147720/",
+      "source": "PubMed",
+      "summary": "Obstructive sleep apnea (OSA) and insomnia are the most common sleep disorders among adults and frequently co-occur (COMISA), along with depression. Sex differences are known in OSA, insomnia, and depression, but little is known about how sex might impact treatment adherence or outcomes. We compared clinical profiles, treatment adherence, and health economic outcomes between women and men with COM",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Sono em Mulheres"
+      ],
+      "fetched_at": "2026-12-08T21:48:12.749929+00:00"
+    },
+    {
+      "id": "241c7fcbdba08659f73288a79e8f46f9",
+      "title": "Longitudinal cortical plasticity during gender-affirming hormone therapy: structural remodeling aligns with sex steroid-related gene expression",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149625/",
+      "source": "PubMed",
+      "summary": "Many transgender individuals seek gender-affirming hormone therapy, involving potent neuroactive sex hormones, whose effects on adult cortical architecture remain poorly understood. Here we show that six months of gender-affirming hormone therapy produced changes in cortical morphology in transgender men (n = 21; testosterone) and transgender women (n = 43; estradiol-based treatment), compared wit",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Estradiol",
+        "Testosterona",
+        "Progesterona",
+        "Cérebro Feminino"
+      ],
+      "fetched_at": "2026-12-08T21:49:55.241902+00:00"
+    },
+    {
+      "id": "8e523c2e066a06841fa17e91841818ac",
+      "title": "A biomaterial-engineered 3D-printed intrauterine device for site specific and controlled mifepristone delivery in uterine fibroid therapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150731/",
+      "source": "PubMed",
+      "summary": "Uterine fibroids (UFs) are the most common benign tumors in women, causing menstrual irregularities, anemia, and pelvic discomfort. Mifepristone (MFP), a selective progesterone receptor modulator (SPRM), shows promise for UF treatment, but no commercial formulations currently exist. This study aimed to develop a 3D-printed intrauterine device (3DP-IUD) for localized and controlled mifepristone (MF",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Progesterona"
+      ],
+      "fetched_at": "2026-12-08T21:48:27.190547+00:00"
+    },
+    {
+      "id": "bb95392a20a6e1cd6cb88e93e37e680b",
+      "title": "[Physiological and Pharmacological Characteristics of Women]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148617/",
+      "source": "PubMed",
+      "summary": "This review article summarises current knowledge on gender-specific differences in physiology and pharmacology and discusses their clinical relevance. Historically, women have often been regarded as a \"deviating norm\" in research, clinical studies and practice. Gender-specific medicine closes these gaps by systematically recording differences in the endocrine system, metabolism, immune system and ",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Menopausa",
+        "Estradiol",
+        "Progesterona"
+      ],
+      "fetched_at": "2026-12-08T21:48:27.190894+00:00"
+    },
+    {
+      "id": "64f46e709cb69b7009ddb04c145c0ba3",
+      "title": "Association Between Mammary Adipocyte Diameter and Survival Outcomes in Breast Cancer Patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146902/",
+      "source": "PubMed",
+      "summary": "Obesity is associated with poorer breast cancer (BC) outcomes, but body mass index (BMI) has limitations in assessing adiposity and metabolic dysfunction. Mammary adipose tissue is metabolically active within the tumor microenvironment, and adipocyte hypertrophy may better capture local effects of obesity on tumor biology. We evaluated the association between mammary adipocyte diameter and surviva",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Estradiol",
+        "Progesterona"
+      ],
+      "fetched_at": "2026-12-08T21:48:27.191122+00:00"
+    },
+    {
+      "id": "e3da6b94dadac165c859894d880f11e8",
+      "title": "A review of fezolinetant for treating vasomotor symptoms associated with menopause",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149278/",
+      "source": "PubMed",
+      "summary": "Juneja P.",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Menopausa"
+      ],
+      "fetched_at": "2026-12-08T21:49:21.897297+00:00"
+    },
+    {
+      "id": "2f72ef63e81027c5fb9f58d296034a27",
+      "title": "Ovarian Aging Through the Lens of the Somatic Compartment, from Drosophila to Mammals",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148739/",
+      "source": "PubMed",
+      "summary": "Organ function declines earlier in ovaries than in many other organs, and menopause has consequences for health beyond fertility. A wide range of studies have attributed reproductive aging to germline defects, such as oocyte aneuploidy. However, single-cell and single-nucleus studies report age-associated transcriptional and cellular changes in ovarian somatic populations inDrosophila, mammalian m",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Menopausa"
+      ],
+      "fetched_at": "2026-12-08T21:49:14.792605+00:00"
+    },
+    {
+      "id": "d556dfc8b6e4cd1b4b84a9c52f127930",
+      "title": "Multicenter Study of Hormone Replacement Therapy for Pubertal Induction in Turner Syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150838/",
+      "source": "PubMed",
+      "summary": "Data on practice patterns of hormone replacement therapy (HRT) for pubertal induction in Turner syndrome (TS) are limited. Our study assessed HRT practice patterns and outcomes in a multicenter United States cohort. Data were abstracted retrospectively on individuals with TS who were seen at one of three institutions in the period from 1 January 2014 to 15 March 2024. Potential subjects were ident",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Terapia Hormonal",
+        "Estradiol",
+        "Progesterona"
+      ],
+      "fetched_at": "2026-12-08T21:49:39.795252+00:00"
+    },
+    {
+      "id": "260e0bedc47caf0d7c2ea1fe46352a3b",
+      "title": "Voice Changes and Laryngoscopic Findings After Exogenous Androgen Exposure in Adult Women",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148989/",
+      "source": "PubMed",
+      "summary": "To characterize fundamental frequency (F0) changes and videolaryngoscopic findings in women with vocal complaints following exogenous androgen exposure. Retrospective cohort study including women evaluated between 2019 and 2025 at a university hospital and a private clinic for vocal complaints following androgen supplementation. All women had discontinued androgen use. Assessment included laryngos",
+      "image": null,
+      "published": "2026-12-07T00:00:00+00:00",
+      "topics": [
+        "Testosterona"
+      ],
+      "fetched_at": "2026-12-08T21:49:55.242057+00:00"
     },
     {
       "id": "fa11bef3cb643c1c006ddd7ce0f665b8",
@@ -172,7 +431,20 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.794553+00:00"
+      "fetched_at": "2026-12-08T21:47:39.177031+00:00"
+    },
+    {
+      "id": "10d0cdd229fcea22f0a9a72f06b7494f",
+      "title": "Early pregnancy exposure to tirzepatide and marked gestational weight gain after tirzepatide discontinuation in a woman with type 2 diabetes and obesity: a case report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151329/",
+      "source": "PubMed",
+      "summary": "Diabetology international · Shibasaki S, Miwa K, Kamegai H et al.",
+      "image": null,
+      "published": "2026-12-06T00:00:00+00:00",
+      "topics": [
+        "Tirzepatida"
+      ],
+      "fetched_at": "2026-12-08T21:47:52.739993+00:00"
     },
     {
       "id": "b0328813ee674cea0033cf11cfc4e9bc",
@@ -188,7 +460,7 @@
         "Brain Fog",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:42:07.438581+00:00"
+      "fetched_at": "2026-12-08T21:50:59.811310+00:00"
     },
     {
       "id": "5a86ed21fe057eece18039679efcc99d",
@@ -201,7 +473,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.573343+00:00"
+      "fetched_at": "2026-12-08T21:50:09.468789+00:00"
     },
     {
       "id": "ef5d4cbaf5c4285e5379b66c93ba0c19",
@@ -217,7 +489,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:02.395793+00:00"
+      "fetched_at": "2026-12-08T21:48:03.078319+00:00"
     },
     {
       "id": "afb03fd827ee9dfde7758b1643eaa3ad",
@@ -244,7 +516,7 @@
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.573213+00:00"
+      "fetched_at": "2026-12-08T21:50:09.468687+00:00"
     },
     {
       "id": "b2cb73c1a13bba48265e961bbbc44b32",
@@ -257,7 +529,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:42:07.438664+00:00"
+      "fetched_at": "2026-12-08T21:50:59.811382+00:00"
     },
     {
       "id": "c75046cc4cc78f4ed58e8707bd559575",
@@ -270,7 +542,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.796124+00:00"
+      "fetched_at": "2026-12-08T21:47:39.178462+00:00"
     },
     {
       "id": "ee26c5daf63258be8fcec2be23cdceec",
@@ -284,7 +556,7 @@
         "Menopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:14.940564+00:00"
+      "fetched_at": "2026-12-08T21:50:06.668425+00:00"
     },
     {
       "id": "80c9444a94f9697fb196a1cce2df684b",
@@ -298,7 +570,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:40:18.484134+00:00"
+      "fetched_at": "2026-12-08T21:49:25.248906+00:00"
     },
     {
       "id": "093bda986dd8b4d8e102b6b86704ad8f",
@@ -311,7 +583,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:36.625226+00:00"
+      "fetched_at": "2026-12-08T21:50:29.452523+00:00"
     },
     {
       "id": "190f94df39585342161dcb2d3dc03370",
@@ -324,7 +596,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.795342+00:00"
+      "fetched_at": "2026-12-08T21:47:39.177724+00:00"
     },
     {
       "id": "3b593f82ba45d63744fa385047860e6e",
@@ -338,7 +610,7 @@
         "Endometriose",
         "Terapia Hormonal"
       ],
-      "fetched_at": "2026-12-07T23:38:28.795627+00:00"
+      "fetched_at": "2026-12-08T21:47:39.178005+00:00"
     },
     {
       "id": "dd93ca3c35a3ea9cea59dc5494b4210a",
@@ -351,7 +623,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.573600+00:00"
+      "fetched_at": "2026-12-08T21:50:09.468979+00:00"
     },
     {
       "id": "1691f16312530559bff42ba7fe9df0b7",
@@ -365,7 +637,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:50.441935+00:00"
+      "fetched_at": "2026-12-08T21:48:27.192216+00:00"
     },
     {
       "id": "4f00d1ce773353761ae486c126be2543",
@@ -378,7 +650,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:05.268791+00:00"
+      "fetched_at": "2026-12-08T21:49:03.329131+00:00"
     },
     {
       "id": "3042dfd9adcc3f77f692b2d8d2d3a07c",
@@ -391,7 +663,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:07.025159+00:00"
+      "fetched_at": "2026-12-08T21:49:14.793880+00:00"
     },
     {
       "id": "3fcdd0b8653d75c2793b50096c23dc9d",
@@ -405,7 +677,7 @@
         "Menopausa",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:40:07.024596+00:00"
+      "fetched_at": "2026-12-08T21:49:14.793409+00:00"
     },
     {
       "id": "bb4970c217a5a571d30b1713756706b9",
@@ -418,7 +690,7 @@
       "topics": [
         "Terapia Hormonal"
       ],
-      "fetched_at": "2026-12-07T23:40:10.185083+00:00"
+      "fetched_at": "2026-12-08T21:49:18.831104+00:00"
     },
     {
       "id": "c8ff8dfbc8cd37a2908e6dbd70676ed5",
@@ -431,7 +703,7 @@
       "topics": [
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:40:18.483522+00:00"
+      "fetched_at": "2026-12-08T21:49:25.248441+00:00"
     },
     {
       "id": "0b5e9bcb155a35d28b5583e554f952ad",
@@ -446,7 +718,7 @@
         "Testosterona",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:41:34.126589+00:00"
+      "fetched_at": "2026-12-08T21:50:26.676558+00:00"
     },
     {
       "id": "de479e34632970b5744037df43adeea2",
@@ -460,7 +732,7 @@
         "Progesterona",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:40:07.029851+00:00"
+      "fetched_at": "2026-12-08T21:49:14.797724+00:00"
     },
     {
       "id": "b767a9ebfea093b73a7685d6fe2aad44",
@@ -473,7 +745,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:26.836603+00:00"
+      "fetched_at": "2026-12-08T21:47:34.369085+00:00"
     },
     {
       "id": "363b3a4388636f625e3dc6bb5d727070",
@@ -487,7 +759,7 @@
         "Endometriose",
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:16.156197+00:00"
+      "fetched_at": "2026-12-08T21:50:07.916040+00:00"
     },
     {
       "id": "d2df5d3908a3db83567d6f99271b7a4d",
@@ -500,7 +772,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.797076+00:00"
+      "fetched_at": "2026-12-08T21:47:39.179259+00:00"
     },
     {
       "id": "2debc395dee2a740be033938ca1da68a",
@@ -515,7 +787,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:18.484850+00:00"
+      "fetched_at": "2026-12-08T21:49:25.249430+00:00"
     },
     {
       "id": "6c07fb746e105057b80b475925e71907",
@@ -535,13 +807,13 @@
       "title": "Characterizing subgroups of postmenopausal women in the United States by their reproductive health history: A latent class analysis",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43131635/",
       "source": "PubMed",
-      "summary": "ObjectivesTo identify and describe subgroups of postmenopausal women in the United States based on their reproductive health history across the life course.Study designA secondary analysis of the Women's Health Initiative clinical trial and observational cohort (n = 161,808) was conducted. Latent class analysis was used to group women according to characteristics of their reproductive health histo",
+      "summary": "Maturitas · Cook CE, Grandi SM, Brown HK et al.",
       "image": null,
       "published": "2026-12-03T00:00:00+00:00",
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:07.030678+00:00"
+      "fetched_at": "2026-12-08T21:49:03.329838+00:00"
     },
     {
       "id": "d0d9dc4dfef75733ad070f3ed5e2997d",
@@ -554,7 +826,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.796587+00:00"
+      "fetched_at": "2026-12-08T21:47:39.178844+00:00"
     },
     {
       "id": "9a05fc07284d24e030a7d5222d9f9f5f",
@@ -569,7 +841,7 @@
         "Terapia Hormonal",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:13.586483+00:00"
+      "fetched_at": "2026-12-08T21:49:21.897886+00:00"
     },
     {
       "id": "29849e2d427df746200be636b68760ea",
@@ -583,7 +855,7 @@
         "Menopausa",
         "Terapia Hormonal"
       ],
-      "fetched_at": "2026-12-07T23:40:10.190044+00:00"
+      "fetched_at": "2026-12-08T21:49:18.836373+00:00"
     },
     {
       "id": "59c437eb06910a2014b67881ea1ca2ca",
@@ -597,7 +869,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:40:18.484671+00:00"
+      "fetched_at": "2026-12-08T21:49:25.249294+00:00"
     },
     {
       "id": "96cce2326977d79e34e558f15d8f22a8",
@@ -610,7 +882,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:14.714284+00:00"
+      "fetched_at": "2026-12-08T21:49:23.128719+00:00"
     },
     {
       "id": "7399ffde73ca8e784d82e719af808dec",
@@ -623,7 +895,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:40.076884+00:00"
+      "fetched_at": "2026-12-08T21:50:33.350409+00:00"
     },
     {
       "id": "9ab71ead8f2762d3a1d4bf6d0d833fe3",
@@ -636,7 +908,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.573813+00:00"
+      "fetched_at": "2026-12-08T21:50:09.469174+00:00"
     },
     {
       "id": "d47e46e6349a37fc3d068d787e8028cf",
@@ -650,7 +922,7 @@
         "Menopausa",
         "Terapia Hormonal"
       ],
-      "fetched_at": "2026-12-07T23:40:10.188971+00:00"
+      "fetched_at": "2026-12-08T21:49:18.835072+00:00"
     },
     {
       "id": "be86b20691a2f60b893802eab9a9809e",
@@ -663,7 +935,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:39:53.370581+00:00"
+      "fetched_at": "2026-12-08T21:48:30.489233+00:00"
     },
     {
       "id": "1f23ae19b964fa46d7e27beac409d9f9",
@@ -676,7 +948,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:07.029651+00:00"
+      "fetched_at": "2026-12-08T21:49:14.797561+00:00"
     },
     {
       "id": "370105445ad6f4dec70bf75f43a5e3e0",
@@ -703,7 +975,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:07.024358+00:00"
+      "fetched_at": "2026-12-08T21:49:14.793137+00:00"
     },
     {
       "id": "f47c324855c866bb7631ad2f07e7a9bb",
@@ -716,7 +988,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.156590+00:00"
+      "fetched_at": "2026-12-08T21:50:07.916321+00:00"
     },
     {
       "id": "dab52b0c92cdcd863771236309f51042",
@@ -729,7 +1001,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.574275+00:00"
+      "fetched_at": "2026-12-08T21:50:09.469561+00:00"
     },
     {
       "id": "4f5615212e18b2930b662162f5a11716",
@@ -742,7 +1014,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.797583+00:00"
+      "fetched_at": "2026-12-08T21:47:39.179689+00:00"
     },
     {
       "id": "cf678df56ca31889884b8d873ceb9bdf",
@@ -755,7 +1027,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.797752+00:00"
+      "fetched_at": "2026-12-08T21:47:39.179828+00:00"
     },
     {
       "id": "11d48ad4384d587e56610902745f3092",
@@ -768,7 +1040,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.574446+00:00"
+      "fetched_at": "2026-12-08T21:50:09.469698+00:00"
     },
     {
       "id": "60a7917a591dcddcea1a73cca0eb9fb9",
@@ -781,7 +1053,7 @@
       "topics": [
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:39:47.616319+00:00"
+      "fetched_at": "2026-12-08T21:48:16.743407+00:00"
     },
     {
       "id": "6332eff6d2242b8f90b7539e8f2d6f6d",
@@ -798,7 +1070,7 @@
         "Cérebro Feminino",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:39:56.937114+00:00"
+      "fetched_at": "2026-12-08T21:48:43.102273+00:00"
     },
     {
       "id": "c3289f708f88671d4ab31702ccd0b97a",
@@ -838,7 +1110,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:13.586543+00:00"
+      "fetched_at": "2026-12-08T21:49:21.897930+00:00"
     },
     {
       "id": "d35c291cec641ed9224ee082b88971fa",
@@ -879,7 +1151,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:26.836003+00:00"
+      "fetched_at": "2026-12-08T21:47:34.368670+00:00"
     },
     {
       "id": "8a8459daa5b92c5bce05038913f6d77d",
@@ -893,7 +1165,21 @@
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.582620+00:00"
+      "fetched_at": "2026-12-08T21:48:00.156690+00:00"
+    },
+    {
+      "id": "f966c9112e7ec17bb1748095d3c584f2",
+      "title": "Deficiency of the membrane androgen receptor ZIP9 alters brain zinc distribution, reproductive endocrinology, and female fertility",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152524/",
+      "source": "PubMed",
+      "summary": "Scientific reports · Wang R, Boseley RE, Geraki K et al.",
+      "image": null,
+      "published": "2026-12-02T00:00:00+00:00",
+      "topics": [
+        "Testosterona",
+        "Cérebro Feminino"
+      ],
+      "fetched_at": "2026-12-08T21:50:02.372789+00:00"
     },
     {
       "id": "9e4aed91e676f1163cd98f08fa714ebe",
@@ -906,7 +1192,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:36.050478+00:00"
+      "fetched_at": "2026-12-08T21:49:55.243128+00:00"
     },
     {
       "id": "342fc2d798213c716337e157cb6def94",
@@ -945,7 +1231,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:13.591354+00:00"
+      "fetched_at": "2026-12-08T21:49:21.901950+00:00"
     },
     {
       "id": "99b89a966026a08bb02e5ec6dac86d1c",
@@ -960,7 +1246,7 @@
         "Perimenopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:07.174783+00:00"
+      "fetched_at": "2026-12-08T21:50:05.035133+00:00"
     },
     {
       "id": "fae06a08a65defb5aeb39bf3f644f3dc",
@@ -973,7 +1259,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.574631+00:00"
+      "fetched_at": "2026-12-08T21:50:09.469873+00:00"
     },
     {
       "id": "2e4419e623da8de45db95119d1043541",
@@ -986,7 +1272,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.574868+00:00"
+      "fetched_at": "2026-12-08T21:50:09.470070+00:00"
     },
     {
       "id": "75aa096bea2f728a965aaa1657c66f82",
@@ -999,7 +1285,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.575100+00:00"
+      "fetched_at": "2026-12-08T21:50:09.470263+00:00"
     },
     {
       "id": "09401673a178f165f42107bad8740053",
@@ -1012,7 +1298,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.798835+00:00"
+      "fetched_at": "2026-12-08T21:47:39.180760+00:00"
     },
     {
       "id": "4a2d694e4b53991bf7afaa1567874b70",
@@ -1025,7 +1311,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.575741+00:00"
+      "fetched_at": "2026-12-08T21:50:09.470775+00:00"
     },
     {
       "id": "86ad163f66776edd700c22ba9e5e7fad",
@@ -1038,7 +1324,7 @@
       "topics": [
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:50.446261+00:00"
+      "fetched_at": "2026-12-08T21:48:27.195599+00:00"
     },
     {
       "id": "f5391a590afb1eaaf2cd99259c55ab17",
@@ -1078,7 +1364,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.576471+00:00"
+      "fetched_at": "2026-12-08T21:50:09.471368+00:00"
     },
     {
       "id": "be94adda85f500018cd7d58c7a4911b9",
@@ -1091,20 +1377,22 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:31.203480+00:00"
+      "fetched_at": "2026-12-08T21:50:24.140016+00:00"
     },
     {
       "id": "eef210d3baebbc9432078554f631a8ad",
       "title": "Antiaging Multimodal Hyaluronic Acid Serum Increased Dermal Glycosaminoglycan Content in Skin Biopsies From Menopausal Women: A Pilot Biomarker Study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43116956/",
       "source": "PubMed",
-      "summary": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.] · Lynch S, Fabi SG, Hooper D et al.",
+      "summary": "BackgroundEstrogen decline at menopause results in reduced synthesis of collagen, elastin, and glycosaminoglycans (GAGs), particularly hyaluronic acid (HA), contributing to skin dryness, reduced turgor, atrophy, and wrinkles.ObjectiveThe objective of this study was to evaluate GAG modulation using biomarker analysis of skin biopsy samples from menopausal women after HA serum application in menopau",
       "image": null,
       "published": "2026-12-01T00:00:00+00:00",
       "topics": [
-        "Menopausa"
+        "Menopausa",
+        "Terapia Hormonal",
+        "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:40:14.714831+00:00"
+      "fetched_at": "2026-12-08T21:49:18.838589+00:00"
     },
     {
       "id": "cab807fb2398a144294d6c2536753e91",
@@ -1118,7 +1406,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:40:13.587242+00:00"
+      "fetched_at": "2026-12-08T21:49:21.898488+00:00"
     },
     {
       "id": "3f6f0512fa78e7e4aefed4ca2b723f8a",
@@ -1133,7 +1421,7 @@
         "Estradiol",
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:36.054055+00:00"
+      "fetched_at": "2026-12-08T21:49:55.246137+00:00"
     },
     {
       "id": "9ee261c0f118a79d0ef9720283ec0a71",
@@ -1162,7 +1450,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:13.591916+00:00"
+      "fetched_at": "2026-12-08T21:49:21.902427+00:00"
     },
     {
       "id": "47136bb06b0cf75af4e71edd3808589d",
@@ -1176,7 +1464,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:31.204986+00:00"
+      "fetched_at": "2026-12-08T21:50:24.141278+00:00"
     },
     {
       "id": "ca1b331c65cf7a38f357c4d67f29edc0",
@@ -1204,7 +1492,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.682316+00:00"
+      "fetched_at": "2026-12-08T21:50:11.052752+00:00"
     },
     {
       "id": "6be4b4ea13916a7983128726373ac4cd",
@@ -1217,7 +1505,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.682382+00:00"
+      "fetched_at": "2026-12-08T21:50:11.052794+00:00"
     },
     {
       "id": "dc3d4ae38bae7b4c0864042e2af03db8",
@@ -1245,7 +1533,7 @@
         "Perimenopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:31.205197+00:00"
+      "fetched_at": "2026-12-08T21:50:24.141471+00:00"
     },
     {
       "id": "a6820f4571c07d4424066648d6fed95d",
@@ -1258,7 +1546,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:56.941764+00:00"
+      "fetched_at": "2026-12-08T21:48:43.106203+00:00"
     },
     {
       "id": "c38d0b8d9230c5e0c77d307e85d81e05",
@@ -1273,7 +1561,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:50.444986+00:00"
+      "fetched_at": "2026-12-08T21:48:27.194588+00:00"
     },
     {
       "id": "a5d8b545e62fab60a356e63dadaff597",
@@ -1286,7 +1574,7 @@
       "topics": [
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:50.443640+00:00"
+      "fetched_at": "2026-12-08T21:48:27.193533+00:00"
     },
     {
       "id": "b9b58a470bc1f5acfdbdfa77c00c45d7",
@@ -1300,7 +1588,7 @@
         "Brain Fog",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:39:53.372888+00:00"
+      "fetched_at": "2026-12-08T21:48:30.491111+00:00"
     },
     {
       "id": "3f526877dbf03324fa7982ce922d40c6",
@@ -1313,7 +1601,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:36.054303+00:00"
+      "fetched_at": "2026-12-08T21:49:55.246367+00:00"
     },
     {
       "id": "173e1fe30579e27a1eb4f9774517c6f1",
@@ -1340,7 +1628,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:02.103538+00:00"
+      "fetched_at": "2026-12-08T21:48:49.775921+00:00"
     },
     {
       "id": "c26c4501c0c1cd648b14a97f5fcb77c7",
@@ -1354,7 +1642,7 @@
         "Menopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:40:02.103692+00:00"
+      "fetched_at": "2026-12-08T21:48:49.776038+00:00"
     },
     {
       "id": "1b14ecb7290603f7f100642da626d70a",
@@ -1393,7 +1681,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:38:42.799153+00:00"
+      "fetched_at": "2026-12-08T21:47:41.967771+00:00"
     },
     {
       "id": "5b64d253a20e20f06b2e9412858de52f",
@@ -1420,7 +1708,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:14.941242+00:00"
+      "fetched_at": "2026-12-08T21:50:06.668960+00:00"
     },
     {
       "id": "b68aea72ab8ed6be9696673f809dd2c0",
@@ -1459,7 +1747,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:13.587634+00:00"
+      "fetched_at": "2026-12-08T21:49:21.898789+00:00"
     },
     {
       "id": "3cdc6e43144cb4383cf1065834c1a50d",
@@ -1473,7 +1761,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:31.205426+00:00"
+      "fetched_at": "2026-12-08T21:50:24.141659+00:00"
     },
     {
       "id": "3cbb903440bfa788c1d885806f797358",
@@ -1486,7 +1774,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:19.405012+00:00"
+      "fetched_at": "2026-12-08T21:49:26.193566+00:00"
     },
     {
       "id": "e46a8bee112cc50934654e02a4ab7146",
@@ -1499,7 +1787,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.579392+00:00"
+      "fetched_at": "2026-12-08T21:50:09.473792+00:00"
     },
     {
       "id": "abe66efa2262252cad89b2c8052118a2",
@@ -1513,7 +1801,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:41:34.126966+00:00"
+      "fetched_at": "2026-12-08T21:50:26.676858+00:00"
     },
     {
       "id": "9a14212a7af33dd0fb8f672ccf8a70a0",
@@ -1527,7 +1815,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:41:32.233254+00:00"
+      "fetched_at": "2026-12-08T21:50:25.066906+00:00"
     },
     {
       "id": "44afa13a1dde1c4f7d595a0b19bdb62c",
@@ -1579,7 +1867,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:39.155088+00:00"
+      "fetched_at": "2026-12-08T21:50:32.186151+00:00"
     },
     {
       "id": "bd42b1b887565f6aafaa2d90ccccf34d",
@@ -1592,7 +1880,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:56.485652+00:00"
+      "fetched_at": "2026-12-08T21:50:48.861670+00:00"
     },
     {
       "id": "4e4efac7d0f8c50281ac64f252cef502",
@@ -1605,7 +1893,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.798043+00:00"
+      "fetched_at": "2026-12-08T21:47:39.180077+00:00"
     },
     {
       "id": "92400c71ed28e812a6c250cbcce8c255",
@@ -1619,7 +1907,7 @@
         "Menopausa",
         "Tirzepatida"
       ],
-      "fetched_at": "2026-12-07T23:40:46.260475+00:00"
+      "fetched_at": "2026-12-08T21:49:58.190724+00:00"
     },
     {
       "id": "8b99471458d487022873890cc8caa911",
@@ -1633,7 +1921,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:50.442553+00:00"
+      "fetched_at": "2026-12-08T21:48:27.192694+00:00"
     },
     {
       "id": "240cb5b686a83d35979ba81e0ba77d92",
@@ -1649,7 +1937,7 @@
         "Perimenopausa",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:56.937342+00:00"
+      "fetched_at": "2026-12-08T21:48:43.102467+00:00"
     },
     {
       "id": "3e08d9b38ff5da86996a6c331148cffc",
@@ -1676,7 +1964,7 @@
         "Testosterona",
         "Brain Fog"
       ],
-      "fetched_at": "2026-12-07T23:40:36.050011+00:00"
+      "fetched_at": "2026-12-08T21:49:55.242769+00:00"
     },
     {
       "id": "b4e24efb6cbffb2e55418546da139ed4",
@@ -1689,7 +1977,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:36.050874+00:00"
+      "fetched_at": "2026-12-08T21:49:55.243477+00:00"
     },
     {
       "id": "815338605eb6707e9cdd684101b2a6b1",
@@ -1702,7 +1990,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:18.485446+00:00"
+      "fetched_at": "2026-12-08T21:48:43.102172+00:00"
     },
     {
       "id": "a284ee04d66866fb79660a0e2acd42a0",
@@ -1716,7 +2004,7 @@
         "Estradiol",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:40:36.052041+00:00"
+      "fetched_at": "2026-12-08T21:49:55.244457+00:00"
     },
     {
       "id": "a2224ad3973ffd3ac74822a5abf941b5",
@@ -1729,7 +2017,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:25.579316+00:00"
+      "fetched_at": "2026-12-08T21:50:09.473743+00:00"
     },
     {
       "id": "aa33a5df732e699af0881e10e6907824",
@@ -1742,7 +2030,7 @@
       "topics": [
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:10.193455+00:00"
+      "fetched_at": "2026-12-08T21:49:02.066621+00:00"
     },
     {
       "id": "013f6d746288bc84244a8b9d83367f2b",
@@ -1757,7 +2045,7 @@
         "Estradiol",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:56.941111+00:00"
+      "fetched_at": "2026-12-08T21:48:43.105640+00:00"
     },
     {
       "id": "9f80b5a7822034447bb34a37b1fe89f0",
@@ -1784,7 +2072,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:38.338549+00:00"
+      "fetched_at": "2026-12-08T21:50:31.322205+00:00"
     },
     {
       "id": "04d273305159c2018962f8e21102cf74",
@@ -1797,7 +2085,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:38.338549+00:00"
+      "fetched_at": "2026-12-08T21:50:31.322205+00:00"
     },
     {
       "id": "b9a926d92453980a87ef7e184b475180",
@@ -1810,7 +2098,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:38.338549+00:00"
+      "fetched_at": "2026-12-08T21:50:31.322205+00:00"
     },
     {
       "id": "553dd6a0ec33f9148cbf737b94828da7",
@@ -1823,7 +2111,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:38.338549+00:00"
+      "fetched_at": "2026-12-08T21:50:31.322205+00:00"
     },
     {
       "id": "be50d9dcdefac3d2ce22e3bf473f4448",
@@ -1836,7 +2124,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:41:38.338549+00:00"
+      "fetched_at": "2026-12-08T21:50:31.322205+00:00"
     },
     {
       "id": "95d5b77628a0866e0a2b3b175128342b",
@@ -1849,7 +2137,7 @@
       "topics": [
         "Tirzepatida"
       ],
-      "fetched_at": "2026-12-07T23:41:38.338549+00:00"
+      "fetched_at": "2026-12-08T21:50:31.322205+00:00"
     },
     {
       "id": "1df18b98b2bdc779c4c6a1189b07cd00",
@@ -1876,7 +2164,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:38.338549+00:00"
+      "fetched_at": "2026-12-08T21:50:31.322205+00:00"
     },
     {
       "id": "54c2b96642c1123ecb3aa014efa9e35d",
@@ -1889,7 +2177,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:38.338549+00:00"
+      "fetched_at": "2026-12-08T21:50:31.322205+00:00"
     },
     {
       "id": "3b6fb7674274848bb49660b34dc35dc9",
@@ -1902,7 +2190,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:38.338549+00:00"
+      "fetched_at": "2026-12-08T21:50:31.322205+00:00"
     },
     {
       "id": "914987c5eb2c145bc714c2d1f6ce9672",
@@ -1916,7 +2204,7 @@
         "Menopausa",
         "Terapia Hormonal"
       ],
-      "fetched_at": "2026-12-07T23:40:10.188788+00:00"
+      "fetched_at": "2026-12-08T21:49:18.834866+00:00"
     },
     {
       "id": "4f1836476c8c45e17949956f33079bc6",
@@ -1933,7 +2221,7 @@
         "Testosterona",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:18.481928+00:00"
+      "fetched_at": "2026-12-08T21:49:25.247111+00:00"
     },
     {
       "id": "bcc6a4de443df77559b49ad1af6100fd",
@@ -1959,7 +2247,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.794493+00:00"
+      "fetched_at": "2026-12-08T21:47:39.176982+00:00"
     },
     {
       "id": "cc44d6ea93de357da2c2291c43543fd8",
@@ -1972,7 +2260,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.680323+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051230+00:00"
     },
     {
       "id": "c67c707fa4eb77d86f394811298b5710",
@@ -1985,7 +2273,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.399084+00:00"
+      "fetched_at": "2026-12-08T21:48:03.081018+00:00"
     },
     {
       "id": "94c58362494027d5117b869a8212b2a8",
@@ -1998,7 +2286,7 @@
       "topics": [
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:40:14.713508+00:00"
+      "fetched_at": "2026-12-08T21:49:23.128071+00:00"
     },
     {
       "id": "30c8106a8a91bd7684c6e01aa92ff40c",
@@ -2011,7 +2299,86 @@
       "topics": [
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:40:56.458253+00:00"
+      "fetched_at": "2026-12-08T21:49:59.514814+00:00"
+    },
+    {
+      "id": "4de637ffc12c629648e80fc744b7c5c3",
+      "title": "Submucosal rectal endometriosis confined to the muscularis propria: a rare incidental finding mimicking a mesenchymal tumor: A case report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150474/",
+      "source": "PubMed",
+      "summary": "Intestinal endometriosis most commonly involves the rectosigmoid region and typically originates from the serosal surface, infiltrating inward. Lesions confined exclusively to the muscularis propria and presenting as submucosal tumors are exceedingly rare and easily misdiagnosed. We report a case of a 44-year-old woman in whom a rectal submucosal lesion was incidentally detected during a routine c",
+      "image": null,
+      "published": "2026-12-01T00:00:00+00:00",
+      "topics": [
+        "Endometriose"
+      ],
+      "fetched_at": "2026-12-08T21:47:39.175029+00:00"
+    },
+    {
+      "id": "f39c24ceaa974fb1ae5b6a34aefa0d5b",
+      "title": "[Cannabinoid-based therapies 2024/2025: a prescribing-relevant overview of current guidelines and studies]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149875/",
+      "source": "PubMed",
+      "summary": "The years 2024 and 2025 represent an important period of development for medical cannabis therapy in Germany. In addition to updated guidelines, high-quality randomized trials have been published, expanding the evidence base for multiple indications. At the same time, the Cannabis Act, which came into effect in April 2024, has fundamentally changed the regulatory framework for prescribers. This re",
+      "image": null,
+      "published": "2026-12-01T00:00:00+00:00",
+      "topics": [
+        "Endometriose"
+      ],
+      "fetched_at": "2026-12-08T21:50:09.468280+00:00"
+    },
+    {
+      "id": "8a303444a20da2c7277daec362d307dd",
+      "title": "Integration of Multiomics and scPagwas to Identify Endometriosis Genetic Risk-Mediated Prognostic Genes and Regulatory Mechanisms in Ovarian Cancer",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147573/",
+      "source": "PubMed",
+      "summary": "Ovarian cancer (OC) remains the most lethal gynecological malignancy with high risk in patients with endometriosis (EMs). This study aimed to establish an integrative multiomics framework combining single-cell RNA sequencing (scRNA-seq) with the single-cell Polygenic Architecture GWAS (scPagwas) algorithm to identify EMs-related prognostic genes and regulatory mechanisms in OC at single-cell resol",
+      "image": null,
+      "published": "2026-12-01T00:00:00+00:00",
+      "topics": [
+        "Endometriose"
+      ],
+      "fetched_at": "2026-12-08T21:47:39.176404+00:00"
+    },
+    {
+      "id": "4397e6da987e2ee656b22b846eb55045",
+      "title": "Menopausal hormone therapy at age 45 to 60 years old, future dementia or cognitive decline: Systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150906/",
+      "source": "PubMed",
+      "summary": "Alzheimer's & dementia : the journal of the Alzheimer's Association · Law SYR, Mukadam N, Pourhadi N et al.",
+      "image": null,
+      "published": "2026-12-01T00:00:00+00:00",
+      "topics": [
+        "Menopausa"
+      ],
+      "fetched_at": "2026-12-08T21:50:22.630161+00:00"
+    },
+    {
+      "id": "e78f3b66f70703a3f2ba3725db7538e3",
+      "title": "Analysis of a case of primary cervical yolk sac tumor after menopause and literature review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150450/",
+      "source": "PubMed",
+      "summary": "Yolk sac tumor (YST) is a rare malignant germ cell tumor, primarily occurring in the ovaries but also reported in various midline locations such as the head, neck, mediastinum, uterus, and vagina. Primary cervical YST occurring in the elderly is exceedingly uncommon, presenting atypically and often misdiagnosed due to its aggressive nature and high malignancy. We reported a 69-year-old female who ",
+      "image": null,
+      "published": "2026-12-01T00:00:00+00:00",
+      "topics": [
+        "Menopausa"
+      ],
+      "fetched_at": "2026-12-08T21:49:14.792303+00:00"
+    },
+    {
+      "id": "3daa99f9774c5b7b7ad0c195962a17ae",
+      "title": "A family with recurrent cases of CAIS: A case report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150502/",
+      "source": "PubMed",
+      "summary": "This article analyzes the clinical features and treatment process of 3 patients with complete androgen insensitivity syndrome (CAIS) from the same family. These patients were treated in the Department of Gynecology of Minzu Hospital Affiliated to Hubei Minzu University and all underwent gonadectomy. In addition, this article delves into the understanding of this rare disease through their cases. T",
+      "image": null,
+      "published": "2026-12-01T00:00:00+00:00",
+      "topics": [
+        "Estradiol",
+        "Testosterona"
+      ],
+      "fetched_at": "2026-12-08T21:49:55.241760+00:00"
     },
     {
       "id": "787212ecbc887e118094cc9158e6433e",
@@ -2040,7 +2407,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:13.593226+00:00"
+      "fetched_at": "2026-12-08T21:49:21.903519+00:00"
     },
     {
       "id": "43fcba8afc26f8376230ac01886a67ce",
@@ -2053,7 +2420,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.329447+00:00"
+      "fetched_at": "2026-12-08T21:50:22.630592+00:00"
     },
     {
       "id": "8672389308a77ca232326ec6a167675e",
@@ -2066,7 +2433,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:27.260113+00:00"
+      "fetched_at": "2026-12-08T21:49:41.150779+00:00"
     },
     {
       "id": "4d63960fbc9d23283c00fac92a582592",
@@ -2105,20 +2472,20 @@
       "topics": [
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:41:31.205631+00:00"
+      "fetched_at": "2026-12-08T21:50:24.141830+00:00"
     },
     {
       "id": "06e89ade491a3e54bbbf9aa92882efb0",
       "title": "Endometriosis-Associated Pain and Traditional Chinese Medicine- Derived Pharmacological Leads: A Narrative Review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43145921/",
       "source": "PubMed",
-      "summary": "Endometriosis-associated pain may be disproportionate to lesion burden and can persist after lesion reduction, indicating contributions from peripheral sensitization, neuroimmune dysregulation, and central amplification. This review examines traditional Chinese medicine-derived compounds, extracts, and formulas in relation to pain mechanisms in endometriosis, considering study models and pain outc",
+      "summary": "IntroductionEndometriosis-associated pain may be disproportionate to lesion burden and can persist after lesion reduction, indicating contributions from peripheral sensitization, neuroimmune dysregulation, and central amplification. This review examines traditional Chinese medicine-derived compounds, extracts, and formulas in relation to pain mechanisms in endometriosis, considering study models a",
       "image": null,
       "published": "2026-11-30T00:00:00+00:00",
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.579572+00:00"
+      "fetched_at": "2026-12-08T21:50:09.473945+00:00"
     },
     {
       "id": "0162e8249781fede208c58be6564f8d1",
@@ -2144,7 +2511,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.792949+00:00"
+      "fetched_at": "2026-12-08T21:47:39.173601+00:00"
     },
     {
       "id": "c5d25398070c0b52b84abde36ede67ec",
@@ -2170,7 +2537,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.579961+00:00"
+      "fetched_at": "2026-12-08T21:50:09.474266+00:00"
     },
     {
       "id": "b8ad8709e0131c7f411f0c80465cbfb3",
@@ -2185,7 +2552,7 @@
         "Estradiol",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:13.593505+00:00"
+      "fetched_at": "2026-12-08T21:49:02.068479+00:00"
     },
     {
       "id": "8030bd0caa09ac52e68425d8b30d57af",
@@ -2199,7 +2566,7 @@
         "Menopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:42:07.438758+00:00"
+      "fetched_at": "2026-12-08T21:50:59.811458+00:00"
     },
     {
       "id": "ffc046576587df5743f2c6eecd2ae15c",
@@ -2213,7 +2580,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:42:07.438824+00:00"
+      "fetched_at": "2026-12-08T21:50:59.811511+00:00"
     },
     {
       "id": "a93b0989a41350c179b1479033ed0489",
@@ -2226,7 +2593,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:42:07.438901+00:00"
+      "fetched_at": "2026-12-08T21:50:59.811585+00:00"
     },
     {
       "id": "4e32d9b11f47b0c7e023b8ef80c1a542",
@@ -2239,7 +2606,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.329535+00:00"
+      "fetched_at": "2026-12-08T21:50:22.630661+00:00"
     },
     {
       "id": "e0d2fab62b2ae9e85ddc88b4ca98d344",
@@ -2268,7 +2635,7 @@
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.157811+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917239+00:00"
     },
     {
       "id": "d7be5335590b74ccc28a4c3a05291a1d",
@@ -2281,7 +2648,7 @@
       "topics": [
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:48.787801+00:00"
+      "fetched_at": "2026-12-08T21:48:17.831329+00:00"
     },
     {
       "id": "0eecfcf7a88737d02531e69aa189d6af",
@@ -2307,7 +2674,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:39:12.917974+00:00"
+      "fetched_at": "2026-12-08T21:48:11.005618+00:00"
     },
     {
       "id": "605a77246540697ddf3dcb9a6d5f004a",
@@ -2320,7 +2687,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:05.270273+00:00"
+      "fetched_at": "2026-12-08T21:49:03.330028+00:00"
     },
     {
       "id": "4e94a71644c58c332ca3d5ae3a5abbcb",
@@ -2335,7 +2702,7 @@
         "Estradiol",
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:18.481494+00:00"
+      "fetched_at": "2026-12-08T21:49:25.246785+00:00"
     },
     {
       "id": "1dd9aa4d2b00069ffafe818e0e5b8974",
@@ -2362,7 +2729,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:11.436608+00:00"
+      "fetched_at": "2026-12-08T21:49:20.116245+00:00"
     },
     {
       "id": "223a9f25f0741c8dd619364ce546391c",
@@ -2376,7 +2743,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:56.943139+00:00"
+      "fetched_at": "2026-12-08T21:48:43.107419+00:00"
     },
     {
       "id": "925441c4c846975682c244b7d8052f81",
@@ -2390,7 +2757,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:56.943304+00:00"
+      "fetched_at": "2026-12-08T21:48:43.107562+00:00"
     },
     {
       "id": "79926b895a438893e39784bfdff300a2",
@@ -2416,7 +2783,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.580384+00:00"
+      "fetched_at": "2026-12-08T21:50:09.474615+00:00"
     },
     {
       "id": "aa5f5cdc88e619779b2d3d760e7d2e10",
@@ -2429,7 +2796,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:39:28.683929+00:00"
+      "fetched_at": "2026-12-08T21:48:12.755238+00:00"
     },
     {
       "id": "f124c565f31f61009ccd6bb56f808c67",
@@ -2469,7 +2836,7 @@
         "Endometriose",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:41:25.580625+00:00"
+      "fetched_at": "2026-12-08T21:50:09.474804+00:00"
     },
     {
       "id": "1f5f39e5b9995602d37b95a3de1d609a",
@@ -2482,7 +2849,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.575536+00:00"
+      "fetched_at": "2026-12-08T21:50:09.470608+00:00"
     },
     {
       "id": "950dde815757040aebc977568e595d51",
@@ -2525,7 +2892,20 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:41:29.329196+00:00"
+      "fetched_at": "2026-12-08T21:50:22.630392+00:00"
+    },
+    {
+      "id": "325c90bf40c30a31d1419cb37bdc76b6",
+      "title": "Gynecologic oncology surgeons' involvement in benign hysterectomy among patients with documented endometriosis: A national analysis of 30-day outcomes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151037/",
+      "source": "PubMed",
+      "summary": "To compare surgical management and 30-day outcomes of benign hysterectomy in patients with documented endometriosis performed by gynecologic oncologists versus obstetrician-gynecologists (OB/GYN). Retrospective cohort study of the ACS NSQIP Targeted Hysterectomy Participant Use File (2014-2022). Patients were assigned a modified anatomic stage (MAS), inspired by revised American Society for Reprod",
+      "image": null,
+      "published": "2026-11-26T00:00:00+00:00",
+      "topics": [
+        "Endometriose"
+      ],
+      "fetched_at": "2026-12-08T21:47:39.174860+00:00"
     },
     {
       "id": "bc60b57c3170c5d2eff614f2894a242a",
@@ -2539,7 +2919,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:42:07.439035+00:00"
+      "fetched_at": "2026-12-08T21:50:59.811700+00:00"
     },
     {
       "id": "a6c8da1c8ce51399543f74e412701b8a",
@@ -2552,7 +2932,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:42:07.439122+00:00"
+      "fetched_at": "2026-12-08T21:50:59.811774+00:00"
     },
     {
       "id": "b9b74a5a41278579bef32122068ca143",
@@ -2579,7 +2959,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.329660+00:00"
+      "fetched_at": "2026-12-08T21:50:22.630762+00:00"
     },
     {
       "id": "444cb02e952cb88ff488225d1c8e631a",
@@ -2592,7 +2972,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.157542+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917052+00:00"
     },
     {
       "id": "c95529e8f8125df3b1f2b2a17e562f1a",
@@ -2606,7 +2986,7 @@
         "Endometriose",
         "Terapia Hormonal"
       ],
-      "fetched_at": "2026-12-07T23:41:16.157630+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917101+00:00"
     },
     {
       "id": "051324fa318599b758de456891233aed",
@@ -2658,7 +3038,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:26.838025+00:00"
+      "fetched_at": "2026-12-08T21:47:34.370238+00:00"
     },
     {
       "id": "9aabab356133cf425adbaaf0f8a49475",
@@ -2672,7 +3052,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:49.696919+00:00"
+      "fetched_at": "2026-12-08T21:50:42.032516+00:00"
     },
     {
       "id": "7c8a45aa9b3ec0c41ea60154ab167ce8",
@@ -2685,7 +3065,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "7a6196a2193bd5796af061c84cb7bf95",
@@ -2698,7 +3078,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "f8f528e89cf7a148c2fb8e62e8c35a56",
@@ -2712,7 +3092,7 @@
         "Menopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "40548b27eccd6bbdcda0b0eee6ace44b",
@@ -2726,7 +3106,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "6b5e5b0dc0bf2211d11f7204f1d4bd24",
@@ -2740,7 +3120,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "7fbddce53b79de1d1d3ee24eee75a36b",
@@ -2753,7 +3133,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "7bdbccf897eefe0238925d39b602a7bd",
@@ -2779,7 +3159,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:11.436820+00:00"
+      "fetched_at": "2026-12-08T21:49:20.116413+00:00"
     },
     {
       "id": "6e7f8c89cc872643d9cd594e3491bbca",
@@ -2793,7 +3173,7 @@
         "Menopausa",
         "Brain Fog"
       ],
-      "fetched_at": "2026-12-07T23:41:31.207205+00:00"
+      "fetched_at": "2026-12-08T21:50:24.143134+00:00"
     },
     {
       "id": "9dbd0ab82fcc2685d2b146fe540be16b",
@@ -2820,7 +3200,7 @@
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.402015+00:00"
+      "fetched_at": "2026-12-08T21:48:03.083424+00:00"
     },
     {
       "id": "e8b75f1108e2d42f0d0e0a0b5bff3c0e",
@@ -2846,7 +3226,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:38:30.060070+00:00"
+      "fetched_at": "2026-12-08T21:47:40.288654+00:00"
     },
     {
       "id": "038f1b1e12ed9e8ede60f046f2322a0c",
@@ -2860,7 +3240,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:38:30.060132+00:00"
+      "fetched_at": "2026-12-08T21:47:40.288706+00:00"
     },
     {
       "id": "5fb45a894b2333b6bb466604a278b483",
@@ -2914,7 +3294,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:11.436557+00:00"
+      "fetched_at": "2026-12-08T21:49:20.116208+00:00"
     },
     {
       "id": "96ecf8c2368664aa9fb256730e08eeb0",
@@ -2928,7 +3308,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:56.942869+00:00"
+      "fetched_at": "2026-12-08T21:48:43.107174+00:00"
     },
     {
       "id": "f6d8300fcd3bf425e53a2f4cc985d6e5",
@@ -2941,7 +3321,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:11.436468+00:00"
+      "fetched_at": "2026-12-08T21:49:20.116148+00:00"
     },
     {
       "id": "4512945ec6edf3c0bb2f17d34f9b10b0",
@@ -2967,7 +3347,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.579768+00:00"
+      "fetched_at": "2026-12-08T21:50:09.474109+00:00"
     },
     {
       "id": "c4a1756abd8c53bdd8bcb1ae7c86136c",
@@ -2993,7 +3373,7 @@
       "topics": [
         "Tirzepatida"
       ],
-      "fetched_at": "2026-12-07T23:38:48.438872+00:00"
+      "fetched_at": "2026-12-08T21:47:59.018060+00:00"
     },
     {
       "id": "d6cc3faceec68721029adaece6506f12",
@@ -3058,7 +3438,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.157992+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917380+00:00"
     },
     {
       "id": "4b26faa2dcdcf7bcaaf27d02433334bd",
@@ -3085,7 +3465,7 @@
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.402697+00:00"
+      "fetched_at": "2026-12-08T21:48:03.083989+00:00"
     },
     {
       "id": "24eca420b9b31faded0525edaf033a60",
@@ -3111,7 +3491,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.680549+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051384+00:00"
     },
     {
       "id": "d427a51cbd32480dd4dbee8d60a6f7a3",
@@ -3124,7 +3504,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:39:12.918357+00:00"
+      "fetched_at": "2026-12-08T21:48:11.005924+00:00"
     },
     {
       "id": "da4716f3eee5ecaa19d37c9446370619",
@@ -3150,7 +3530,7 @@
       "topics": [
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:48.788164+00:00"
+      "fetched_at": "2026-12-08T21:48:17.831631+00:00"
     },
     {
       "id": "aecedeb121a58acf4224ca109906ab9c",
@@ -3189,7 +3569,20 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:40:10.192742+00:00"
+      "fetched_at": "2026-12-08T21:49:18.839290+00:00"
+    },
+    {
+      "id": "5c3205c4a5ac919d133af23d28b2db52",
+      "title": "Vitamin D for the management of genitourinary syndrome of menopause: a scoping review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151298/",
+      "source": "PubMed",
+      "summary": "Frontiers in public health · Zhang Y, Du S, Zhang Y et al.",
+      "image": null,
+      "published": "2026-11-23T00:00:00+00:00",
+      "topics": [
+        "Menopausa"
+      ],
+      "fetched_at": "2026-12-08T21:49:03.328247+00:00"
     },
     {
       "id": "425cfba0f3ba9662db75482f0b84d9d6",
@@ -3215,7 +3608,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.158054+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917428+00:00"
     },
     {
       "id": "5631e1a987a7ee35393ab0d0894538c3",
@@ -3241,7 +3634,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:27.260744+00:00"
+      "fetched_at": "2026-12-08T21:49:41.151237+00:00"
     },
     {
       "id": "fe7e84fd0e292129d931051c9b8c48dd",
@@ -3254,7 +3647,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:39:53.373138+00:00"
+      "fetched_at": "2026-12-08T21:48:30.491317+00:00"
     },
     {
       "id": "431df67e11b430d5566af40090afe2b4",
@@ -3349,7 +3742,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "1f5d5fe4b478a2908973e0fda9d85c11",
@@ -3402,7 +3795,7 @@
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.402933+00:00"
+      "fetched_at": "2026-12-08T21:48:03.084206+00:00"
     },
     {
       "id": "39fd6d4c8091bf966ba737ee94ac1455",
@@ -3444,7 +3837,7 @@
         "Endometriose",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:41:25.581627+00:00"
+      "fetched_at": "2026-12-08T21:50:09.475602+00:00"
     },
     {
       "id": "33208e1ed24632ca02f7a83e31114f8f",
@@ -3457,7 +3850,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.401561+00:00"
+      "fetched_at": "2026-12-08T21:48:03.083065+00:00"
     },
     {
       "id": "c5935c36d1c16ba311eb74578ef114da",
@@ -3484,7 +3877,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.158282+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917632+00:00"
     },
     {
       "id": "f2a5508fa9862deeb7f6d80988fc480d",
@@ -3497,7 +3890,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:54.684243+00:00"
+      "fetched_at": "2026-12-08T21:48:31.608693+00:00"
     },
     {
       "id": "e26e6b1df182fcab818d01fc9741e410",
@@ -3525,7 +3918,7 @@
         "Estradiol",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:56.937595+00:00"
+      "fetched_at": "2026-12-08T21:48:43.102671+00:00"
     },
     {
       "id": "4c4c372b6f681c071e9beeea9ba8d04f",
@@ -3554,7 +3947,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:18.478776+00:00"
+      "fetched_at": "2026-12-08T21:49:25.244413+00:00"
     },
     {
       "id": "d8d983add0cbfd64ba0a3de024aac824",
@@ -3567,7 +3960,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.156146+00:00"
+      "fetched_at": "2026-12-08T21:50:07.915999+00:00"
     },
     {
       "id": "d6ede668570e493791bde0577c03da7c",
@@ -3580,7 +3973,20 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.582791+00:00"
+      "fetched_at": "2026-12-08T21:48:00.156832+00:00"
+    },
+    {
+      "id": "3f1d37e644c5e55981c43ce556897e2d",
+      "title": "Dilatative versus steno-occlusive intracranial arteriopathies in patients with sickle cell disease: A retrospective study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084925/",
+      "source": "PubMed",
+      "summary": "BackgroundSickle cell disease (SCD) is associated with dilatative intracranial arteriopathy (DIA) and steno-occlusive intracranial arteriopathy (SOA), but their prevalence, relationship, and clinical correlates remain incompletely characterized.ObjectiveTo determine the prevalence and co-occurrence of DIA and SOA in adults with SCD and identify features independently associated with each.MethodsWe",
+      "image": null,
+      "published": "2026-11-20T00:00:00+00:00",
+      "topics": [
+        "Cérebro Feminino"
+      ],
+      "fetched_at": "2026-12-08T21:50:04.036654+00:00"
     },
     {
       "id": "a327a63cbfa4707cf86a15adf24e9fdd",
@@ -3594,7 +4000,7 @@
         "Progesterona",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:40:36.054556+00:00"
+      "fetched_at": "2026-12-08T21:49:55.246606+00:00"
     },
     {
       "id": "7a47e7b93529bfb388bce640db85837f",
@@ -3608,7 +4014,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:54.685104+00:00"
+      "fetched_at": "2026-12-08T21:48:31.609370+00:00"
     },
     {
       "id": "d9cdd7fae8d4230939df3cf762bcc57a",
@@ -3621,7 +4027,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:39:12.918521+00:00"
+      "fetched_at": "2026-12-08T21:48:11.006035+00:00"
     },
     {
       "id": "5c62672f4c5584b3477f2e84d0e334e4",
@@ -3634,7 +4040,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:54.685035+00:00"
+      "fetched_at": "2026-12-08T21:48:31.609314+00:00"
     },
     {
       "id": "2adf7885c3aeaa83b867e6422396be54",
@@ -3662,7 +4068,7 @@
         "Terapia Hormonal",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.403543+00:00"
+      "fetched_at": "2026-12-08T21:48:03.084729+00:00"
     },
     {
       "id": "2a8ab72c465b0e5e4eed29a2073b5670",
@@ -3689,7 +4095,7 @@
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.403808+00:00"
+      "fetched_at": "2026-12-08T21:48:03.084940+00:00"
     },
     {
       "id": "8d1b82409ae75a7536aac79844ab68c6",
@@ -3702,7 +4108,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:08.476338+00:00"
+      "fetched_at": "2026-12-08T21:49:15.900286+00:00"
     },
     {
       "id": "7c3046a559d30d03dad8eb7094ff4d4f",
@@ -3741,7 +4147,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:41:29.329953+00:00"
+      "fetched_at": "2026-12-08T21:50:22.630999+00:00"
     },
     {
       "id": "847ce93ee2e6f41133319c353d061916",
@@ -3780,7 +4186,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.157922+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917326+00:00"
     },
     {
       "id": "5c3a1e157f6640df17bd46cc687a31ee",
@@ -3819,7 +4225,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:29.984688+00:00"
+      "fetched_at": "2026-12-08T21:48:13.873177+00:00"
     },
     {
       "id": "58b755ae0359e611a1e04b797f1f4309",
@@ -3835,7 +4241,7 @@
         "Perimenopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:14.948790+00:00"
+      "fetched_at": "2026-12-08T21:50:06.675039+00:00"
     },
     {
       "id": "814edddd8ca2a99ca527ef6451b511fe",
@@ -3848,7 +4254,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:27.259772+00:00"
+      "fetched_at": "2026-12-08T21:49:41.150491+00:00"
     },
     {
       "id": "98f5eca1da715188db15d2ab24e6ce86",
@@ -3913,7 +4319,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.158446+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917743+00:00"
     },
     {
       "id": "a890fdf1b0db67c2b3ad476867d9b2a8",
@@ -3966,7 +4372,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:54.685154+00:00"
+      "fetched_at": "2026-12-08T21:48:31.609412+00:00"
     },
     {
       "id": "664ddaf0de3a3c410e24d5a8bca67ab7",
@@ -3995,7 +4401,7 @@
         "Testosterona",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:41:34.128618+00:00"
+      "fetched_at": "2026-12-08T21:50:26.678147+00:00"
     },
     {
       "id": "86a4470b79bdd526c1cdcfd332be95c8",
@@ -4021,7 +4427,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:39:48.788331+00:00"
+      "fetched_at": "2026-12-08T21:48:17.831766+00:00"
     },
     {
       "id": "8d44a9c935e256f1fc9a6bd4b92b4724",
@@ -4048,7 +4454,7 @@
         "Menopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:29.329824+00:00"
+      "fetched_at": "2026-12-08T21:50:22.630894+00:00"
     },
     {
       "id": "79036c9088cae6a15037644602c7f997",
@@ -4062,7 +4468,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:41:34.128832+00:00"
+      "fetched_at": "2026-12-08T21:50:26.678320+00:00"
     },
     {
       "id": "b5a9213824cbe754628c1436a9389de5",
@@ -4075,7 +4481,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:14.943575+00:00"
+      "fetched_at": "2026-12-08T21:50:06.670885+00:00"
     },
     {
       "id": "3ba002d771c8e8592e8e0ccbc188bd33",
@@ -4090,7 +4496,7 @@
         "Estradiol",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:04.082256+00:00"
+      "fetched_at": "2026-12-08T21:49:02.068710+00:00"
     },
     {
       "id": "118f3eb4f84a56996591289d7cad82b2",
@@ -4103,7 +4509,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.400664+00:00"
+      "fetched_at": "2026-12-08T21:48:03.082371+00:00"
     },
     {
       "id": "fdf454316584877610375a6f579d13b5",
@@ -4118,7 +4524,7 @@
         "Perimenopausa",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:56.944313+00:00"
+      "fetched_at": "2026-12-08T21:48:43.108445+00:00"
     },
     {
       "id": "7fa59064e45bd8546c3bfa5f7a6966b4",
@@ -4132,7 +4538,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:04.083401+00:00"
+      "fetched_at": "2026-12-08T21:49:02.069595+00:00"
     },
     {
       "id": "0da3cf6f0d8f5ab507ede8314c4f717d",
@@ -4145,7 +4551,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:26.837399+00:00"
+      "fetched_at": "2026-12-08T21:47:34.369726+00:00"
     },
     {
       "id": "8e6f00504f4a66fbebc4b0e9d00400e3",
@@ -4158,7 +4564,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:26.837462+00:00"
+      "fetched_at": "2026-12-08T21:47:34.369774+00:00"
     },
     {
       "id": "287727944f04d284cf7e151e9a1ceca0",
@@ -4171,7 +4577,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:26.837526+00:00"
+      "fetched_at": "2026-12-08T21:47:34.369825+00:00"
     },
     {
       "id": "5b0e14d9e2e4b846b3b2a55f2a351f04",
@@ -4184,7 +4590,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:14.714401+00:00"
+      "fetched_at": "2026-12-08T21:49:23.128827+00:00"
     },
     {
       "id": "115ed6a161b80db15d9075f85b9f6573",
@@ -4197,7 +4603,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.680415+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051287+00:00"
     },
     {
       "id": "ad97e1b2d84eb6b30288fc0f93026bfc",
@@ -4210,7 +4616,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.582861+00:00"
+      "fetched_at": "2026-12-08T21:48:00.156890+00:00"
     },
     {
       "id": "f8d71d2b2c31357d61862396d820072d",
@@ -4223,7 +4629,7 @@
       "topics": [
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:36.052553+00:00"
+      "fetched_at": "2026-12-08T21:49:55.244860+00:00"
     },
     {
       "id": "533655cea25e23d7591e60ab98feea70",
@@ -4249,7 +4655,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.795283+00:00"
+      "fetched_at": "2026-12-08T21:47:39.177671+00:00"
     },
     {
       "id": "6a556e8ed13c84b069234dc9d06127e0",
@@ -4264,7 +4670,7 @@
         "Estradiol",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:31.207877+00:00"
+      "fetched_at": "2026-12-08T21:50:24.143722+00:00"
     },
     {
       "id": "2717e0f0893da6e9340aa4afef50b328",
@@ -4291,7 +4697,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "6f2badad0a0b6f12d1a054b2fffca2cd",
@@ -4305,7 +4711,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:27.261200+00:00"
+      "fetched_at": "2026-12-08T21:48:31.609592+00:00"
     },
     {
       "id": "bdfd379c64948c226157327d4ef13759",
@@ -4318,7 +4724,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:40:04.084947+00:00"
+      "fetched_at": "2026-12-08T21:49:02.070840+00:00"
     },
     {
       "id": "c78241fa13ac817730866f1bf09ef2bc",
@@ -4331,7 +4737,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "3bf43f740f94eb180f8c3970a133c2cf",
@@ -4344,7 +4750,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "45a563ee30d01c023694003b56541a29",
@@ -4357,7 +4763,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "370e427b55c7b887cd11da6db589cf9d",
@@ -4370,7 +4776,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "072efbf80938efc50c58013e277c4830",
@@ -4383,7 +4789,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "7b53abc3cf0e1417ac22a40c6760ce5a",
@@ -4409,7 +4815,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:51.829992+00:00"
+      "fetched_at": "2026-12-08T21:50:44.679460+00:00"
     },
     {
       "id": "620e0607204b246ca3923be904be9153",
@@ -4488,7 +4894,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.404550+00:00"
+      "fetched_at": "2026-12-08T21:48:03.085596+00:00"
     },
     {
       "id": "f36bb92f2adf4f66d7eb90babab80edb",
@@ -4502,7 +4908,7 @@
         "Estradiol",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.584019+00:00"
+      "fetched_at": "2026-12-08T21:48:00.157841+00:00"
     },
     {
       "id": "0f074bbd2e8f858f5ef631020874e298",
@@ -4515,7 +4921,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.396885+00:00"
+      "fetched_at": "2026-12-08T21:48:03.079189+00:00"
     },
     {
       "id": "7969b499e8fe40428b9c34df24d94bbe",
@@ -4528,7 +4934,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:39:51.689092+00:00"
+      "fetched_at": "2026-12-08T21:48:28.360514+00:00"
     },
     {
       "id": "078c698c6ca4886737074999d649f09c",
@@ -4568,7 +4974,7 @@
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.404295+00:00"
+      "fetched_at": "2026-12-08T21:48:03.085375+00:00"
     },
     {
       "id": "fcf5b84bd5dfd29cf0276d907d925c70",
@@ -4596,7 +5002,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:39:53.373780+00:00"
+      "fetched_at": "2026-12-08T21:48:30.491867+00:00"
     },
     {
       "id": "ff99943d5a7097cfa34feef730484df3",
@@ -4610,7 +5016,7 @@
         "Menopausa",
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:36.048543+00:00"
+      "fetched_at": "2026-12-08T21:49:55.241122+00:00"
     },
     {
       "id": "1255094a480b1fa5bb7e95dea4575e80",
@@ -4637,7 +5043,7 @@
         "Terapia Hormonal",
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:10.187039+00:00"
+      "fetched_at": "2026-12-08T21:49:18.832693+00:00"
     },
     {
       "id": "4e3436093fe73f2af6001235ad98f8d4",
@@ -4651,7 +5057,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:56.944955+00:00"
+      "fetched_at": "2026-12-08T21:48:43.108982+00:00"
     },
     {
       "id": "ba606c36d7afec7a6b2993365d19c002",
@@ -4665,7 +5071,7 @@
         "Adenomiose",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:02.402472+00:00"
+      "fetched_at": "2026-12-08T21:48:03.083811+00:00"
     },
     {
       "id": "46656a747a4f803b0042d8168dc600fe",
@@ -4678,7 +5084,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:38:30.059904+00:00"
+      "fetched_at": "2026-12-08T21:47:40.288506+00:00"
     },
     {
       "id": "94f488dc0c67d264d04802ed5b8bf1ad",
@@ -4691,7 +5097,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.158504+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917788+00:00"
     },
     {
       "id": "3f5da87715e86e68a04b272bd834a64d",
@@ -4704,7 +5110,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:40:14.714576+00:00"
+      "fetched_at": "2026-12-08T21:49:23.128968+00:00"
     },
     {
       "id": "20ff37615bdd01cb559355ff3a3014cb",
@@ -4717,7 +5123,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.329317+00:00"
+      "fetched_at": "2026-12-08T21:50:22.630491+00:00"
     },
     {
       "id": "bb0433766d536aa00cad32d09019e1d3",
@@ -4730,7 +5136,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:42:04.066428+00:00"
+      "fetched_at": "2026-12-08T21:50:56.448143+00:00"
     },
     {
       "id": "1f62667b98d4c967c7bae9faf6ea0025",
@@ -4757,7 +5163,7 @@
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:41:51.830475+00:00"
+      "fetched_at": "2026-12-08T21:50:44.679851+00:00"
     },
     {
       "id": "76471107582704c66a5b3768c40f62fd",
@@ -4770,7 +5176,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.405133+00:00"
+      "fetched_at": "2026-12-08T21:48:03.086059+00:00"
     },
     {
       "id": "40cfd598e7d36e3df08dfa2222fa496c",
@@ -4784,7 +5190,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:27.261267+00:00"
+      "fetched_at": "2026-12-08T21:49:20.116925+00:00"
     },
     {
       "id": "befb4bd530e66997a9380727a84039d1",
@@ -4827,7 +5233,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.680617+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051434+00:00"
     },
     {
       "id": "844d9c5e95782c08e76a4765297c86b2",
@@ -4842,7 +5248,7 @@
         "Testosterona",
         "Progesterona"
       ],
-      "fetched_at": "2026-11-25T19:49:32.791419+00:00"
+      "fetched_at": "2026-12-08T21:48:30.487664+00:00"
     },
     {
       "id": "bc90139205880759c5fabe48e52850bf",
@@ -4948,7 +5354,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.158225+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917588+00:00"
     },
     {
       "id": "9f2ea2da64ab48408a693524e79cf8c2",
@@ -4974,7 +5380,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:56.944762+00:00"
+      "fetched_at": "2026-12-08T21:48:43.108820+00:00"
     },
     {
       "id": "2197981ad1dde037e0d60b07c200c0d0",
@@ -4991,7 +5397,7 @@
         "Testosterona",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:26.043001+00:00"
+      "fetched_at": "2026-12-08T21:49:39.796530+00:00"
     },
     {
       "id": "cdb0fdf5a6eddbbc6a78631c3f713d41",
@@ -5017,7 +5423,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:40:04.085173+00:00"
+      "fetched_at": "2026-12-08T21:49:02.071021+00:00"
     },
     {
       "id": "d9edf338e8f1001c153b50776c5f82c9",
@@ -5030,7 +5436,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.156873+00:00"
+      "fetched_at": "2026-12-08T21:50:07.916535+00:00"
     },
     {
       "id": "1622b012df2ca3f5da1421fba5243fea",
@@ -5058,7 +5464,7 @@
         "Perimenopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:14.949305+00:00"
+      "fetched_at": "2026-12-08T21:50:06.675440+00:00"
     },
     {
       "id": "8e268e366abdeca371b6c1658368c095",
@@ -5097,7 +5503,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.405333+00:00"
+      "fetched_at": "2026-12-08T21:48:03.086212+00:00"
     },
     {
       "id": "b15889e1eec48141ae3b53dcd1b2457b",
@@ -5110,7 +5516,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:54.685552+00:00"
+      "fetched_at": "2026-12-08T21:48:31.609729+00:00"
     },
     {
       "id": "b38add8b360eb97f96a80c849f5793ce",
@@ -5124,7 +5530,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:11.437529+00:00"
+      "fetched_at": "2026-12-08T21:49:20.116981+00:00"
     },
     {
       "id": "73aac9dfb753e4a00d303aed7313942e",
@@ -5137,7 +5543,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:56.488199+00:00"
+      "fetched_at": "2026-12-08T21:50:48.863727+00:00"
     },
     {
       "id": "3693f1994dd7d670e6e8eea180b6c12b",
@@ -5152,7 +5558,7 @@
         "Perimenopausa",
         "Brain Fog"
       ],
-      "fetched_at": "2026-12-07T23:41:31.207486+00:00"
+      "fetched_at": "2026-12-08T21:50:24.143377+00:00"
     },
     {
       "id": "5da90e03500d6809e96a020a5ebb36ad",
@@ -5214,14 +5620,14 @@
       "title": "Corrigendum to 'Endometriosis and Adenomyosis Unveiled Through Single-cell Glasses' [American Journal of Obstetrics and Gynecology 232/4S (2025) S104-S122]",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43034123/",
       "source": "PubMed",
-      "summary": "Giudice LC, Liu B, Irwin JC.",
+      "summary": "American journal of obstetrics and gynecology · Giudice LC, Liu B, Irwin JC",
       "image": null,
       "published": "2026-11-14T00:00:00+00:00",
       "topics": [
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.405409+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158242+00:00"
     },
     {
       "id": "6aabf810dce4cff67504a1299329455f",
@@ -5289,7 +5695,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.400897+00:00"
+      "fetched_at": "2026-12-08T21:48:03.082553+00:00"
     },
     {
       "id": "9643f2bdd5daffb890c1491d08216005",
@@ -5302,7 +5708,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:25.581283+00:00"
+      "fetched_at": "2026-12-08T21:50:09.475331+00:00"
     },
     {
       "id": "02ffa0a50f6b3ec759d4e04c6695d4be",
@@ -5318,6 +5724,20 @@
       "fetched_at": "2026-11-30T23:09:49.759812+00:00"
     },
     {
+      "id": "4cac77e493f3579df8a8bd97a3e113da",
+      "title": "Danggui Liuhuang Tang (DGLHT) alleviates inflammation-driven perimenopausal ovarian dysfunction by inhibiting the TLR4/NF-κB/NLRP3 cascade",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025719/",
+      "source": "PubMed",
+      "summary": "Ethnopharmacological relevancePerimenopausal ovarian dysfunction is closely correlated with chronic ovarian inflammation and decreased ovarian reserve, with the TLR4/NF-κB/NLRP3 inflammatory pathway serving as the core pathogenic regulator. Targeted inhibition of this inflammatory signaling cascade and subsequent ovarian cell apoptosis is a key therapeutic approach for improving perimenopausal ova",
+      "image": null,
+      "published": "2026-11-13T00:00:00+00:00",
+      "topics": [
+        "Menopausa",
+        "Perimenopausa"
+      ],
+      "fetched_at": "2026-12-08T21:48:43.100404+00:00"
+    },
+    {
       "id": "3ec81284ccc4833a0186a55614677df4",
       "title": "The breast at perimenopause",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43021725/",
@@ -5329,7 +5749,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:54.685965+00:00"
+      "fetched_at": "2026-12-08T21:48:31.610054+00:00"
     },
     {
       "id": "e37400be8339baf1b2faeb4a3fcbe9f7",
@@ -5355,7 +5775,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.584757+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158425+00:00"
     },
     {
       "id": "c05a06dfa0bee91a39fe3368e955d41a",
@@ -5395,7 +5815,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.680805+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051589+00:00"
     },
     {
       "id": "bbb251965dab4518d9b172add9b8e64d",
@@ -5408,7 +5828,7 @@
       "topics": [
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:19.404790+00:00"
+      "fetched_at": "2026-12-08T21:49:26.193397+00:00"
     },
     {
       "id": "f9a8506c831812511b3fda685227066c",
@@ -5447,7 +5867,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:36.056129+00:00"
+      "fetched_at": "2026-12-08T21:49:55.247915+00:00"
     },
     {
       "id": "e513e55506e23f1b814e59d15743bf99",
@@ -5460,7 +5880,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.584458+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158194+00:00"
     },
     {
       "id": "6945a6cc3bdfcf9a221559ccb77e17f0",
@@ -5540,7 +5960,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:31.206833+00:00"
+      "fetched_at": "2026-12-08T21:50:24.142816+00:00"
     },
     {
       "id": "4b1287d84c2dd91964c7523eb8eb4c0d",
@@ -5554,7 +5974,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:02.401785+00:00"
+      "fetched_at": "2026-12-08T21:48:03.083241+00:00"
     },
     {
       "id": "55ced3683abe9cfd2006f8835e8a580d",
@@ -5595,7 +6015,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:41:25.581443+00:00"
+      "fetched_at": "2026-12-08T21:50:09.475448+00:00"
     },
     {
       "id": "7ea057d3675992e124b2fcbcbd4257ce",
@@ -5621,7 +6041,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.157008+00:00"
+      "fetched_at": "2026-12-08T21:50:07.916652+00:00"
     },
     {
       "id": "93e5eccc333f8e100e455854d96b67c7",
@@ -5647,7 +6067,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:41:34.133436+00:00"
+      "fetched_at": "2026-12-08T21:50:26.681889+00:00"
     },
     {
       "id": "6f2a06e377495f32b1d3ca2df73eec29",
@@ -5662,7 +6082,7 @@
         "Terapia Hormonal",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.156452+00:00"
+      "fetched_at": "2026-12-08T21:50:07.916225+00:00"
     },
     {
       "id": "cf77aa8c26f116b6e4d14f1a814143eb",
@@ -5730,7 +6150,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.584814+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158473+00:00"
     },
     {
       "id": "69129f95d5c94a4308512eb500044a08",
@@ -5770,7 +6190,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:40:07.022664+00:00"
+      "fetched_at": "2026-12-08T21:49:14.790844+00:00"
     },
     {
       "id": "89285ebf0435ae427176aa1c284d2fde",
@@ -5823,7 +6243,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:41:34.126256+00:00"
+      "fetched_at": "2026-12-08T21:50:26.676267+00:00"
     },
     {
       "id": "cc0f9522559d97825a48f5a4ad0c6cd8",
@@ -5850,7 +6270,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:07.174198+00:00"
+      "fetched_at": "2026-12-08T21:50:05.034680+00:00"
     },
     {
       "id": "48598b2dfc767966da7ad7e4a111ee05",
@@ -5865,7 +6285,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:26.042022+00:00"
+      "fetched_at": "2026-12-08T21:49:39.795671+00:00"
     },
     {
       "id": "f18a230d85daf441642653f0c7740776",
@@ -5878,7 +6298,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:39:12.918292+00:00"
+      "fetched_at": "2026-12-08T21:48:11.005871+00:00"
     },
     {
       "id": "63112bd51c07ea3f42643af9bb34d5c2",
@@ -5892,7 +6312,7 @@
         "Endometriose",
         "Terapia Hormonal"
       ],
-      "fetched_at": "2026-12-07T23:41:16.157411+00:00"
+      "fetched_at": "2026-12-08T21:50:07.916954+00:00"
     },
     {
       "id": "3d54ce59b4121f8982d9d56b61ba6df0",
@@ -5906,7 +6326,7 @@
         "Testosterona",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:41:25.576034+00:00"
+      "fetched_at": "2026-12-08T21:50:09.471014+00:00"
     },
     {
       "id": "f7535c3bfda70efa89dd9a69f73cec74",
@@ -5920,7 +6340,7 @@
         "Menopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:14.943344+00:00"
+      "fetched_at": "2026-12-08T21:50:06.670710+00:00"
     },
     {
       "id": "d9ab26b72618c74ecc4b6de32493a66c",
@@ -5933,7 +6353,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.680481+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051338+00:00"
     },
     {
       "id": "5c0e1b03c4832dee1ba3f96d363fe412",
@@ -5947,7 +6367,7 @@
         "Menopausa",
         "Terapia Hormonal"
       ],
-      "fetched_at": "2026-12-07T23:40:08.476002+00:00"
+      "fetched_at": "2026-12-08T21:49:15.900033+00:00"
     },
     {
       "id": "131b8bfa52858d38a7546eda0a59efc0",
@@ -5960,7 +6380,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.329596+00:00"
+      "fetched_at": "2026-12-08T21:50:22.630711+00:00"
     },
     {
       "id": "5766b12d136cbc0f69f42a0a2a2a7e8b",
@@ -5986,7 +6406,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:40:26.041803+00:00"
+      "fetched_at": "2026-12-08T21:49:39.795491+00:00"
     },
     {
       "id": "b963a786e719eb153b3ab97d8e14c158",
@@ -6012,7 +6432,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:10.184755+00:00"
+      "fetched_at": "2026-12-08T21:49:18.830832+00:00"
     },
     {
       "id": "438c77a78f2b7b6fe0ee21af0d283b94",
@@ -6038,7 +6458,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.680868+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051637+00:00"
     },
     {
       "id": "e4bdfe55cb10441812dd280c5f12085a",
@@ -6106,7 +6526,7 @@
         "Perimenopausa",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:11.438026+00:00"
+      "fetched_at": "2026-12-08T21:49:20.117389+00:00"
     },
     {
       "id": "4013095fc1fa5f97d6f02e5b88a46684",
@@ -6119,7 +6539,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:14.944712+00:00"
+      "fetched_at": "2026-12-08T21:50:06.671769+00:00"
     },
     {
       "id": "666b75317f749c1896c609a4df244aee",
@@ -6226,7 +6646,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.584080+00:00"
+      "fetched_at": "2026-12-08T21:48:00.157891+00:00"
     },
     {
       "id": "af6e49172d4314c85300d34dd9f71496",
@@ -6241,7 +6661,7 @@
         "Testosterona",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:36.055379+00:00"
+      "fetched_at": "2026-12-08T21:49:55.247257+00:00"
     },
     {
       "id": "76ebf45a7e01b23ecc418226eddcba53",
@@ -6254,7 +6674,7 @@
       "topics": [
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:39:53.374012+00:00"
+      "fetched_at": "2026-12-08T21:48:30.492059+00:00"
     },
     {
       "id": "21716a5abe33a88d105d8813e6f39905",
@@ -6268,7 +6688,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:13.587429+00:00"
+      "fetched_at": "2026-12-08T21:49:21.898630+00:00"
     },
     {
       "id": "f2d93cecd63eca871e23353431261d1b",
@@ -6282,7 +6702,7 @@
         "Estradiol",
         "Brain Fog"
       ],
-      "fetched_at": "2026-12-07T23:41:31.207685+00:00"
+      "fetched_at": "2026-12-08T21:50:24.143553+00:00"
     },
     {
       "id": "44a485da1120df2e41e26fd28549613c",
@@ -6295,7 +6715,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.157692+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917147+00:00"
     },
     {
       "id": "650fc3a37b3b7961831421e2a0a1d351",
@@ -6321,7 +6741,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.401315+00:00"
+      "fetched_at": "2026-12-08T21:48:03.082885+00:00"
     },
     {
       "id": "73cd817e930093cbd3ee3408d8dbd97c",
@@ -6334,7 +6754,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.400427+00:00"
+      "fetched_at": "2026-12-08T21:48:03.082196+00:00"
     },
     {
       "id": "f9cc199f35653d69ac18e4ad37749480",
@@ -6347,7 +6767,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:48.787856+00:00"
+      "fetched_at": "2026-12-08T21:48:17.831374+00:00"
     },
     {
       "id": "808ee3a927e736ac5ec44b79a8b0c0bd",
@@ -6360,7 +6780,7 @@
       "topics": [
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:26.043300+00:00"
+      "fetched_at": "2026-12-08T21:49:39.796814+00:00"
     },
     {
       "id": "972c275332e7d9f0fbb74ddfebff052b",
@@ -6373,7 +6793,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:38:42.800212+00:00"
+      "fetched_at": "2026-12-08T21:47:41.968689+00:00"
     },
     {
       "id": "1b15bf0abd45c1e92d1493f37fc80ae5",
@@ -6387,7 +6807,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:39:47.620560+00:00"
+      "fetched_at": "2026-12-08T21:48:16.746926+00:00"
     },
     {
       "id": "312f0f820b6e4e35e568d8d3d567c2b0",
@@ -6400,7 +6820,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.584954+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158590+00:00"
     },
     {
       "id": "322bee6a6c47dc4d70c71f43677281ac",
@@ -6454,7 +6874,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:40.076884+00:00"
+      "fetched_at": "2026-12-08T21:50:33.350409+00:00"
     },
     {
       "id": "e794cb260aabf37dd5542a0a2c48ea74",
@@ -6469,7 +6889,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "40de029fea3cfe3f5b30be3a34e5f806",
@@ -6495,7 +6915,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "b48721b724cbc17fe0cf0f26a3e84a49",
@@ -6509,7 +6929,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "4d8e7f3231200c42b89f79040d48d21e",
@@ -6535,7 +6955,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.680922+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051681+00:00"
     },
     {
       "id": "686fe9cac685322fbe3b23e73f47b1f5",
@@ -6548,7 +6968,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.680980+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051729+00:00"
     },
     {
       "id": "5f489e4564fa57094a9add86457dfb4f",
@@ -6628,7 +7048,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.158378+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917695+00:00"
     },
     {
       "id": "f76a35f2a41a2c5923dd6be995b9c0b9",
@@ -6641,7 +7061,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:27.260568+00:00"
+      "fetched_at": "2026-12-08T21:49:41.151109+00:00"
     },
     {
       "id": "5b7f0ec5fc68b9cad790ea781eed707f",
@@ -6654,7 +7074,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.157481+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917005+00:00"
     },
     {
       "id": "543f1a317c4b38106e4594306085366a",
@@ -6669,7 +7089,7 @@
         "Progesterona",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:41:34.127385+00:00"
+      "fetched_at": "2026-12-08T21:50:26.677172+00:00"
     },
     {
       "id": "9f086877bf36be26bbbc0a253f339f62",
@@ -6682,7 +7102,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:05.268656+00:00"
+      "fetched_at": "2026-12-08T21:49:03.329052+00:00"
     },
     {
       "id": "3835f959310eee1506259187fce269d3",
@@ -6723,7 +7143,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.585079+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158693+00:00"
     },
     {
       "id": "96db96380cb87af1f8692e361d48870a",
@@ -6790,7 +7210,7 @@
       "topics": [
         "Terapia Hormonal"
       ],
-      "fetched_at": "2026-12-07T23:39:29.985449+00:00"
+      "fetched_at": "2026-12-08T21:48:13.873810+00:00"
     },
     {
       "id": "781f43f083e508e8984cf9ff165e57ac",
@@ -6936,7 +7356,7 @@
       "topics": [
         "Terapia Hormonal"
       ],
-      "fetched_at": "2026-12-07T23:40:13.588392+00:00"
+      "fetched_at": "2026-12-08T21:49:21.899392+00:00"
     },
     {
       "id": "5b7f63294ef53e0bf96d2ceab0bdd0fe",
@@ -6949,7 +7369,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.330286+00:00"
+      "fetched_at": "2026-12-08T21:50:22.631277+00:00"
     },
     {
       "id": "f24bae5847c7ba3f9e4d37b1fec30193",
@@ -6962,7 +7382,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.330221+00:00"
+      "fetched_at": "2026-12-08T21:50:22.631223+00:00"
     },
     {
       "id": "a7946cc4aadd862f98b6228ecf3b2c37",
@@ -6976,7 +7396,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:41:34.128330+00:00"
+      "fetched_at": "2026-12-08T21:50:26.677929+00:00"
     },
     {
       "id": "ec73877bb8f6fcd0edc6b168dd657be9",
@@ -6990,7 +7410,7 @@
         "Menopausa",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.397504+00:00"
+      "fetched_at": "2026-12-08T21:48:03.079685+00:00"
     },
     {
       "id": "d0b8947b32116f5253c8af2f31e329ec",
@@ -7030,7 +7450,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.585016+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158642+00:00"
     },
     {
       "id": "c55c92db6e694dcd159611fb2647c4f7",
@@ -7057,7 +7477,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:39:28.680349+00:00"
+      "fetched_at": "2026-12-08T21:48:12.752317+00:00"
     },
     {
       "id": "d5f5f334993c6d2eb44f919003dc02b6",
@@ -7072,7 +7492,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:38:42.802546+00:00"
+      "fetched_at": "2026-12-08T21:47:41.970699+00:00"
     },
     {
       "id": "16cd98a8074edf918b502fdcff991d21",
@@ -7098,7 +7518,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.330632+00:00"
+      "fetched_at": "2026-12-08T21:50:22.631546+00:00"
     },
     {
       "id": "5696c5aa7db5e4900cc91704885a3fec",
@@ -7115,7 +7535,7 @@
         "Progesterona",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:38:42.803809+00:00"
+      "fetched_at": "2026-12-08T21:47:41.971827+00:00"
     },
     {
       "id": "b81481a0fcf46acef4aa282529b9661a",
@@ -7128,7 +7548,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.585199+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158794+00:00"
     },
     {
       "id": "f697ac1ce8532984d60111440091f54b",
@@ -7167,7 +7587,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.157310+00:00"
+      "fetched_at": "2026-12-08T21:50:07.916887+00:00"
     },
     {
       "id": "cd532ebe1d65135863f07355c6052162",
@@ -7181,6 +7601,20 @@
         "Endometriose"
       ],
       "fetched_at": "2026-12-03T12:25:18.695583+00:00"
+    },
+    {
+      "id": "301a9bdc63c1f42152821d79990b5e32",
+      "title": "A sex-specific modification of the SARA questionnaire for obstructive sleep apnea screening: Comparative validation against six other tools in the HypnoLaus cohort",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43002845/",
+      "source": "PubMed",
+      "summary": "Backgroundand objectivesObstructive sleep apnea is significantly underdiagnosed in women, partly because existing screening tools were developed in male-predominant cohorts and may fail to capture female-specific clinical presentations.MethodsWe used the HypnoLaus population-based cohort (n = 1540; 718 women, 822 men) to evaluate seven OSA screening tools in this cross-sectional study and assessed",
+      "image": null,
+      "published": "2026-11-07T00:00:00+00:00",
+      "topics": [
+        "Menopausa",
+        "Sono em Mulheres"
+      ],
+      "fetched_at": "2026-12-08T21:49:14.791053+00:00"
     },
     {
       "id": "c82c76fed6577c6a75eded198dfb20c9",
@@ -7207,7 +7641,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:31.203903+00:00"
+      "fetched_at": "2026-12-08T21:50:24.140366+00:00"
     },
     {
       "id": "c108887b4aa86f7b3f93f1614f6521f8",
@@ -7246,7 +7680,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.585307+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158883+00:00"
     },
     {
       "id": "4ace5f77d38befe73160acd7ff951981",
@@ -7259,7 +7693,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.793266+00:00"
+      "fetched_at": "2026-12-08T21:47:39.173918+00:00"
     },
     {
       "id": "319fc98e54af0b031a5d4908c6b1283e",
@@ -7272,7 +7706,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.585253+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158839+00:00"
     },
     {
       "id": "df633d8fb730bdcaafa6471c55ff0e40",
@@ -7326,7 +7760,7 @@
       "topics": [
         "Terapia Hormonal"
       ],
-      "fetched_at": "2026-12-07T23:40:04.087139+00:00"
+      "fetched_at": "2026-12-08T21:49:02.072624+00:00"
     },
     {
       "id": "08ac3374fc4f5e059e52415f4b72682f",
@@ -7339,7 +7773,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.584885+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158531+00:00"
     },
     {
       "id": "26a0f98f8dddf3e4a673d83aa5d2cc0e",
@@ -7352,7 +7786,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:56.938192+00:00"
+      "fetched_at": "2026-12-08T21:48:43.103162+00:00"
     },
     {
       "id": "82590ac79860fecbc4616c10c50d927b",
@@ -7365,7 +7799,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:39:28.676727+00:00"
+      "fetched_at": "2026-12-08T21:48:12.749422+00:00"
     },
     {
       "id": "5ed201e5cb1837ca2f4ecb3bf6351cbc",
@@ -7378,7 +7812,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:31.208304+00:00"
+      "fetched_at": "2026-12-08T21:50:24.144079+00:00"
     },
     {
       "id": "7aa6cc8c2b2a8312ff70237cff039035",
@@ -7392,7 +7826,7 @@
         "Lipedema",
         "Tirzepatida"
       ],
-      "fetched_at": "2026-12-07T23:41:26.680745+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051532+00:00"
     },
     {
       "id": "d504de46ce1309ae9ef4a2dbac3a345f",
@@ -7405,7 +7839,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.576679+00:00"
+      "fetched_at": "2026-12-08T21:50:09.471527+00:00"
     },
     {
       "id": "fbdcf4d430658d159a4e7d03e677f880",
@@ -7418,7 +7852,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.158165+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917531+00:00"
     },
     {
       "id": "5b473134a126f96529957791cbbe19aa",
@@ -7444,7 +7878,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.580920+00:00"
+      "fetched_at": "2026-12-08T21:50:09.475041+00:00"
     },
     {
       "id": "f479fced5da3faef14dd5b92bb3f1c2e",
@@ -7459,7 +7893,7 @@
         "Cérebro Feminino",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:31.202025+00:00"
+      "fetched_at": "2026-12-08T21:50:24.138829+00:00"
     },
     {
       "id": "161baf40dfbfce657e3991d04fcef472",
@@ -7472,7 +7906,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:26.837319+00:00"
+      "fetched_at": "2026-12-08T21:47:34.369672+00:00"
     },
     {
       "id": "0d5bd29bc3175cc5d1dd69ad0ad5189e",
@@ -7485,7 +7919,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:26.836729+00:00"
+      "fetched_at": "2026-12-08T21:47:34.369183+00:00"
     },
     {
       "id": "3d74800aa1a8bb9be7bad8ef1c081b0d",
@@ -7538,7 +7972,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:42.943093+00:00"
+      "fetched_at": "2026-12-08T21:50:35.042323+00:00"
     },
     {
       "id": "d9676d99dcc39d8b1e5d86bcad3858bf",
@@ -7551,7 +7985,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:42.943093+00:00"
+      "fetched_at": "2026-12-08T21:50:35.042323+00:00"
     },
     {
       "id": "177ffeeeeb976e8bbe70b050dcd8635d",
@@ -7565,7 +7999,7 @@
         "Endometriose",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:38:28.793569+00:00"
+      "fetched_at": "2026-12-08T21:47:39.174227+00:00"
     },
     {
       "id": "059a06a706c21aa74a62ecf14118a5df",
@@ -7776,7 +8210,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:38:48.437082+00:00"
+      "fetched_at": "2026-12-08T21:47:59.016665+00:00"
     },
     {
       "id": "3c6e2b1417da6aee1783995d4372dc50",
@@ -7803,7 +8237,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:54.683538+00:00"
+      "fetched_at": "2026-12-08T21:48:31.608094+00:00"
     },
     {
       "id": "87b8472ee6cebbe59b2d4b4bf7035b70",
@@ -7832,7 +8266,7 @@
         "Estradiol",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:41:31.204198+00:00"
+      "fetched_at": "2026-12-08T21:50:24.140642+00:00"
     },
     {
       "id": "a7b7a4f61ec381d9893f8b231d74a7ca",
@@ -7848,7 +8282,7 @@
         "Estradiol",
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:36.057549+00:00"
+      "fetched_at": "2026-12-08T21:47:41.971619+00:00"
     },
     {
       "id": "c34d6e8f6111257250505f9855cde7c7",
@@ -7861,7 +8295,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:13.589399+00:00"
+      "fetched_at": "2026-12-08T21:49:21.900288+00:00"
     },
     {
       "id": "974146f230e445517b51c7575fa51cb0",
@@ -7875,7 +8309,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:56.938567+00:00"
+      "fetched_at": "2026-12-08T21:48:43.103474+00:00"
     },
     {
       "id": "26a14c6a5f51e6a8f9e7c1d9dadb039e",
@@ -7966,7 +8400,7 @@
       "topics": [
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:39:29.985533+00:00"
+      "fetched_at": "2026-12-08T21:48:13.873875+00:00"
     },
     {
       "id": "01abd47829b7909a226edda09f99484b",
@@ -8018,7 +8452,7 @@
       "topics": [
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:39:11.694262+00:00"
+      "fetched_at": "2026-12-08T21:48:09.811323+00:00"
     },
     {
       "id": "e0953e849b3e7a89287eb5f14e27d103",
@@ -8033,7 +8467,7 @@
         "Terapia Hormonal",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:40:18.480659+00:00"
+      "fetched_at": "2026-12-08T21:49:25.245861+00:00"
     },
     {
       "id": "6044f00cc6dcf008cc3c3529589d1258",
@@ -8046,7 +8480,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:14.945533+00:00"
+      "fetched_at": "2026-12-08T21:50:06.672391+00:00"
     },
     {
       "id": "07603e7ce0c10379fb23d38c53199b4e",
@@ -8059,7 +8493,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:39:12.918948+00:00"
+      "fetched_at": "2026-12-08T21:48:11.006370+00:00"
     },
     {
       "id": "f9f5af287df9625bc844ca0136ab5512",
@@ -8085,7 +8519,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:39:53.375686+00:00"
+      "fetched_at": "2026-12-08T21:48:30.493417+00:00"
     },
     {
       "id": "880805f02e977aeda40a07cbc2721276",
@@ -8099,7 +8533,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:54.685732+00:00"
+      "fetched_at": "2026-12-08T21:48:31.609869+00:00"
     },
     {
       "id": "ac7ff71b6acf82945c14d177ff5e87da",
@@ -8138,7 +8572,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:04.080258+00:00"
+      "fetched_at": "2026-12-08T21:49:02.067049+00:00"
     },
     {
       "id": "cddcf10f133d378c615874fc5c1bfe08",
@@ -8151,7 +8585,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:40:26.047706+00:00"
+      "fetched_at": "2026-12-08T21:49:39.800555+00:00"
     },
     {
       "id": "513316a7aa0c1cebf7158910c1f7b4bc",
@@ -8177,7 +8611,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:40:02.103481+00:00"
+      "fetched_at": "2026-12-08T21:48:49.775876+00:00"
     },
     {
       "id": "17bbf9aafcba2120b96607f78d5b9d91",
@@ -8190,7 +8624,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:26.836788+00:00"
+      "fetched_at": "2026-12-08T21:47:34.369229+00:00"
     },
     {
       "id": "e541995ea61ea1b86d530cb21ea922c1",
@@ -8273,7 +8707,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.330860+00:00"
+      "fetched_at": "2026-12-08T21:50:22.631723+00:00"
     },
     {
       "id": "f8b412b6a44e4b11e4bf2760c44a30c0",
@@ -8313,7 +8747,7 @@
         "Menopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:14.945924+00:00"
+      "fetched_at": "2026-12-08T21:50:06.672701+00:00"
     },
     {
       "id": "4501605bf88e01db3a45b563234971ec",
@@ -8380,7 +8814,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.330810+00:00"
+      "fetched_at": "2026-12-08T21:50:22.631682+00:00"
     },
     {
       "id": "a686a23d339855a61507d2cb0ad65d4d",
@@ -8395,7 +8829,7 @@
         "Estradiol",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:34.127586+00:00"
+      "fetched_at": "2026-12-08T21:50:26.677336+00:00"
     },
     {
       "id": "1ece7bf39d5415f75129f006fbcbf4f5",
@@ -8436,7 +8870,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:13.585187+00:00"
+      "fetched_at": "2026-12-08T21:49:21.896771+00:00"
     },
     {
       "id": "1d40fc7da4933f039abb7187dd7a7143",
@@ -8531,7 +8965,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.330172+00:00"
+      "fetched_at": "2026-12-08T21:50:22.631182+00:00"
     },
     {
       "id": "4e4086c369404b5a8871b08867617be3",
@@ -8544,7 +8978,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:36.056697+00:00"
+      "fetched_at": "2026-12-08T21:49:55.248350+00:00"
     },
     {
       "id": "1b8a8c729b1133c7628551c8c08c4c52",
@@ -8572,7 +9006,7 @@
         "Menopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:14.943010+00:00"
+      "fetched_at": "2026-12-08T21:50:06.670420+00:00"
     },
     {
       "id": "a09a5762e1b92ed6be7ba69000819061",
@@ -8586,7 +9020,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:56.943775+00:00"
+      "fetched_at": "2026-12-08T21:48:43.107992+00:00"
     },
     {
       "id": "52c0ea8a9f247007eaf6cce4803b44f6",
@@ -8599,7 +9033,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:40:36.053173+00:00"
+      "fetched_at": "2026-12-08T21:49:55.245385+00:00"
     },
     {
       "id": "10ac7330b68a0ff9ab01e6471164a83e",
@@ -8714,13 +9148,13 @@
       "title": "Corrigendum to \"Mechanism of Bushen Wenyang Huayu Formula against oxidative damage by Let-7b-Bach1 in the treatment of endometriosis\" [J. Ethnopharmacol. 363 (2026) 121392]",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42971831/",
       "source": "PubMed",
-      "summary": "Journal of ethnopharmacology · Zhang Y, Luo L, Liu L et al.",
+      "summary": "Zhang Y, Luo L, Liu L, Hu S, Niu R, Xi Y, Liu Q, Wu S, Sun Y, Zhao J, Zhang Y, He M.",
       "image": null,
       "published": "2026-11-02T00:00:00+00:00",
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-11-10T17:31:27.292935+00:00"
+      "fetched_at": "2026-12-08T21:47:39.172840+00:00"
     },
     {
       "id": "066747606d8b180d5ea0e995686664ea",
@@ -8746,7 +9180,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:51.689683+00:00"
+      "fetched_at": "2026-12-08T21:48:28.360974+00:00"
     },
     {
       "id": "c7a709dec157140da43ca7ac53ec7dc4",
@@ -8761,7 +9195,7 @@
         "Terapia Hormonal",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:39:53.376133+00:00"
+      "fetched_at": "2026-12-08T21:48:30.493791+00:00"
     },
     {
       "id": "742eb487d522578afe4b8d4a1fc6e4fa",
@@ -8774,7 +9208,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:51.831475+00:00"
+      "fetched_at": "2026-12-08T21:50:44.680648+00:00"
     },
     {
       "id": "f3c0ef0c73d19d371e4b620e11c80c1f",
@@ -8909,7 +9343,7 @@
         "Estradiol",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:40:04.085989+00:00"
+      "fetched_at": "2026-12-08T21:49:02.071688+00:00"
     },
     {
       "id": "f1f716a8a0f150ccc34739933c203d18",
@@ -8922,7 +9356,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:54.685792+00:00"
+      "fetched_at": "2026-12-08T21:48:31.609916+00:00"
     },
     {
       "id": "a9563e1f7a9800e5ba9ac2e2012ad486",
@@ -8962,7 +9396,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:39:28.681122+00:00"
+      "fetched_at": "2026-12-08T21:48:12.752973+00:00"
     },
     {
       "id": "e13e7248882dba613ae273e8d95ee45b",
@@ -9015,7 +9449,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:14.949567+00:00"
+      "fetched_at": "2026-12-08T21:50:06.675644+00:00"
     },
     {
       "id": "6ba533b8b7066238ccb2a62f4c028a86",
@@ -9029,7 +9463,7 @@
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:58.813596+00:00"
+      "fetched_at": "2026-12-08T21:48:46.682205+00:00"
     },
     {
       "id": "294a2d28ab758eec1fc90c3676716c36",
@@ -9043,7 +9477,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:18.476435+00:00"
+      "fetched_at": "2026-12-08T21:49:25.242477+00:00"
     },
     {
       "id": "103ca88966a99b0eca9e9e539597e93c",
@@ -9056,7 +9490,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:54.684963+00:00"
+      "fetched_at": "2026-12-08T21:48:31.609256+00:00"
     },
     {
       "id": "89174d7268533dcaba9a47a91e501a98",
@@ -9070,7 +9504,7 @@
         "Estradiol",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.580151+00:00"
+      "fetched_at": "2026-12-08T21:50:09.474424+00:00"
     },
     {
       "id": "d8079f8be076ca69fbd74e7bf56ce9f4",
@@ -9097,7 +9531,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:39:29.985318+00:00"
+      "fetched_at": "2026-12-08T21:48:13.873722+00:00"
     },
     {
       "id": "dd4e021340391a9370e3bfbf856b8ce1",
@@ -9164,7 +9598,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:39.155088+00:00"
+      "fetched_at": "2026-12-08T21:50:32.186151+00:00"
     },
     {
       "id": "cf34af92e5530a04bb2ca0308432f14b",
@@ -9177,7 +9611,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:39.155088+00:00"
+      "fetched_at": "2026-12-08T21:50:32.186151+00:00"
     },
     {
       "id": "89d09f58ee5161fe0e4d3541dbc28d34",
@@ -9190,7 +9624,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:39.155088+00:00"
+      "fetched_at": "2026-12-08T21:50:32.186151+00:00"
     },
     {
       "id": "d34f9d48764e01f3f45047551801f651",
@@ -9270,7 +9704,7 @@
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:29.985799+00:00"
+      "fetched_at": "2026-12-08T21:48:13.874082+00:00"
     },
     {
       "id": "888617126ad3c7294fdb85370412497f",
@@ -9283,7 +9717,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:19.405078+00:00"
+      "fetched_at": "2026-12-08T21:49:26.193640+00:00"
     },
     {
       "id": "ff2c1e721baa5066654cebf11a35e309",
@@ -9311,7 +9745,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:14.946891+00:00"
+      "fetched_at": "2026-12-08T21:50:06.673476+00:00"
     },
     {
       "id": "82c777b8f3f055e9e59164c4b1b1da91",
@@ -9479,7 +9913,7 @@
       "topics": [
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:41:34.130166+00:00"
+      "fetched_at": "2026-12-08T21:50:26.679363+00:00"
     },
     {
       "id": "3c3c3112be03f7a261693e8c50ef84d1",
@@ -9520,7 +9954,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:07.174723+00:00"
+      "fetched_at": "2026-12-08T21:50:05.035086+00:00"
     },
     {
       "id": "3fabddeda569f74723c3478cc10afdf3",
@@ -9546,7 +9980,7 @@
       "topics": [
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:26.044171+00:00"
+      "fetched_at": "2026-12-08T21:49:39.797557+00:00"
     },
     {
       "id": "d6d36827f777e06e2c1ce8797b8131b9",
@@ -9600,7 +10034,7 @@
         "Cérebro Feminino",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:40:04.087609+00:00"
+      "fetched_at": "2026-12-08T21:49:02.073021+00:00"
     },
     {
       "id": "d63a2b40448552ae9487bc2e83914318",
@@ -9682,7 +10116,7 @@
       "topics": [
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:40:26.048528+00:00"
+      "fetched_at": "2026-12-08T21:49:39.801228+00:00"
     },
     {
       "id": "cd841cecff4a421d90c2f1d87baa8e42",
@@ -9708,7 +10142,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:39.155088+00:00"
+      "fetched_at": "2026-12-08T21:50:32.186151+00:00"
     },
     {
       "id": "ec85f96091b60c78f5ab5e788edb292b",
@@ -9723,7 +10157,7 @@
         "Tirzepatida",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:38:46.816045+00:00"
+      "fetched_at": "2026-12-08T21:47:52.740728+00:00"
     },
     {
       "id": "00845c2efd89436b3c7ea00828641b73",
@@ -9871,7 +10305,7 @@
         "Cérebro Feminino",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:31.208991+00:00"
+      "fetched_at": "2026-12-08T21:50:24.144635+00:00"
     },
     {
       "id": "473eb71cfb900797c734a3e7b11d4704",
@@ -9897,7 +10331,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:39.155088+00:00"
+      "fetched_at": "2026-12-08T21:50:32.186151+00:00"
     },
     {
       "id": "e3ed89e62037a3079738a4196811a12d",
@@ -9963,7 +10397,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.680684+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051485+00:00"
     },
     {
       "id": "da0b6ace7b5687c5f24c16da16004bc0",
@@ -9977,7 +10411,7 @@
         "Menopausa",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.404873+00:00"
+      "fetched_at": "2026-12-08T21:48:03.085842+00:00"
     },
     {
       "id": "d9b068a4d3679fbd336f005a03feda99",
@@ -10055,7 +10489,7 @@
       "topics": [
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:39:02.404689+00:00"
+      "fetched_at": "2026-12-08T21:48:03.085702+00:00"
     },
     {
       "id": "b719a39099960c86e32670427d269470",
@@ -10107,7 +10541,7 @@
       "topics": [
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:41:34.130508+00:00"
+      "fetched_at": "2026-12-08T21:50:26.679623+00:00"
     },
     {
       "id": "f3932ef71918b7af947e5a4f4b4b52e9",
@@ -10147,7 +10581,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:39.155088+00:00"
+      "fetched_at": "2026-12-08T21:50:32.186151+00:00"
     },
     {
       "id": "b14e5eff9ae9599352d088c0e503c469",
@@ -10186,7 +10620,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:39.155088+00:00"
+      "fetched_at": "2026-12-08T21:50:32.186151+00:00"
     },
     {
       "id": "cc16b9c8910986b2bbec3ad1f27b6217",
@@ -10199,7 +10633,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-06T18:36:46.650246+00:00"
+      "fetched_at": "2026-12-08T21:48:03.983807+00:00"
     },
     {
       "id": "48663e29606829e53c96917530adf061",
@@ -10283,7 +10717,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:39.155088+00:00"
+      "fetched_at": "2026-12-08T21:50:32.186151+00:00"
     },
     {
       "id": "05299754c1292d9731351e5259d4b0af",
@@ -10310,7 +10744,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.682264+00:00"
+      "fetched_at": "2026-12-08T21:50:11.052706+00:00"
     },
     {
       "id": "5eb8be50c31dbea8965f694424f92faa",
@@ -10324,7 +10758,7 @@
         "Endometriose",
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:39.155088+00:00"
+      "fetched_at": "2026-12-08T21:50:32.186151+00:00"
     },
     {
       "id": "6f2d4f236e79ad590260d09e161402a5",
@@ -10337,7 +10771,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:29.329045+00:00"
+      "fetched_at": "2026-12-08T21:50:22.630273+00:00"
     },
     {
       "id": "ec7634dfc978340aa16841786d657274",
@@ -10351,7 +10785,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:41:32.233199+00:00"
+      "fetched_at": "2026-12-08T21:50:25.066859+00:00"
     },
     {
       "id": "3eb3c0ec4bf77767cc19972492bf31ae",
@@ -10417,7 +10851,7 @@
         "Menopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:14.947544+00:00"
+      "fetched_at": "2026-12-08T21:50:06.674008+00:00"
     },
     {
       "id": "cc9f6e78aa64d3c1497c34bfd4eda48e",
@@ -10488,7 +10922,7 @@
         "Estradiol",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:13.590187+00:00"
+      "fetched_at": "2026-12-08T21:49:21.900972+00:00"
     },
     {
       "id": "5a67c2eea6a13edc73d41674badf96b7",
@@ -10501,7 +10935,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.681191+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051894+00:00"
     },
     {
       "id": "43b0bc41aa6b66752cb75212198a9cbc",
@@ -10568,7 +11002,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.681136+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051850+00:00"
     },
     {
       "id": "60d695ebba088a1aab3f0bd96f3c8090",
@@ -10581,7 +11015,7 @@
       "topics": [
         "Testosterona"
       ],
-      "fetched_at": "2026-12-07T23:39:51.689846+00:00"
+      "fetched_at": "2026-12-08T21:48:28.361100+00:00"
     },
     {
       "id": "d22a038ccc55843d3418ed4b2e6eb41a",
@@ -10698,7 +11132,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.584704+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158383+00:00"
     },
     {
       "id": "14c4159ce683f93367d5fc778625e174",
@@ -10713,7 +11147,7 @@
         "Terapia Hormonal",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:26.047913+00:00"
+      "fetched_at": "2026-12-08T21:49:39.800750+00:00"
     },
     {
       "id": "ea58ee3e6f0bb52411d2ce757fa0b2d8",
@@ -10727,7 +11161,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:41:34.131063+00:00"
+      "fetched_at": "2026-12-08T21:50:26.680063+00:00"
     },
     {
       "id": "b0e2ca9862a533a689d7c59bfc4d8c28",
@@ -10740,7 +11174,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.157200+00:00"
+      "fetched_at": "2026-12-08T21:50:07.916802+00:00"
     },
     {
       "id": "591263a7a3f0ac759e9a8472d47d8d61",
@@ -10792,7 +11226,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.681252+00:00"
+      "fetched_at": "2026-12-08T21:50:11.051944+00:00"
     },
     {
       "id": "daf9f8143bdd37e4d0cdfb951ed7460c",
@@ -10805,7 +11239,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:27.915359+00:00"
+      "fetched_at": "2026-12-08T21:50:21.520324+00:00"
     },
     {
       "id": "8041ba7d7adca0488643c1aee694fb15",
@@ -10818,7 +11252,7 @@
       "topics": [
         "Tirzepatida"
       ],
-      "fetched_at": "2026-12-07T23:38:48.432223+00:00"
+      "fetched_at": "2026-12-08T21:47:59.012726+00:00"
     },
     {
       "id": "6f517cb068f94b9133c963e6558eac0e",
@@ -10831,7 +11265,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:51.689973+00:00"
+      "fetched_at": "2026-12-08T21:48:28.361198+00:00"
     },
     {
       "id": "f3a14238251e7d05453f07a8119dedf8",
@@ -10897,7 +11331,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:56.490115+00:00"
+      "fetched_at": "2026-12-08T21:50:48.865215+00:00"
     },
     {
       "id": "e9eeaa32bd865e328a38018b9545abfd",
@@ -10938,7 +11372,7 @@
         "Estradiol",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:39:11.695086+00:00"
+      "fetched_at": "2026-12-08T21:48:09.811985+00:00"
     },
     {
       "id": "c7725ca9a051e3f289d867f260b39671",
@@ -11018,7 +11452,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:37.185478+00:00"
+      "fetched_at": "2026-12-08T21:49:56.503326+00:00"
     },
     {
       "id": "2a008a8fcd97b406004a99c0225a67b5",
@@ -11031,7 +11465,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:38:30.059503+00:00"
+      "fetched_at": "2026-12-08T21:47:40.288165+00:00"
     },
     {
       "id": "33e60a2ca972b7c70669ef77bec0d89c",
@@ -11059,7 +11493,7 @@
         "Estradiol",
         "Brain Fog"
       ],
-      "fetched_at": "2026-12-07T23:41:31.204344+00:00"
+      "fetched_at": "2026-12-08T21:50:24.140765+00:00"
     },
     {
       "id": "623cff6e0cd08d802e51e28ff0a1f4e4",
@@ -11072,7 +11506,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:39:29.985864+00:00"
+      "fetched_at": "2026-12-08T21:48:13.874134+00:00"
     },
     {
       "id": "070cf0551f26da132b94b378190a2b33",
@@ -11114,7 +11548,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:41:51.832108+00:00"
+      "fetched_at": "2026-12-08T21:50:44.681149+00:00"
     },
     {
       "id": "062a33d7db1c03182234621b14f5d56e",
@@ -11249,7 +11683,7 @@
         "Menopausa",
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "37fd0b4f04e4db764ec8dda45dd015fa",
@@ -11276,7 +11710,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "3e90e61a7bb3b920a1906f613898b25b",
@@ -11289,7 +11723,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "d51e44ae6c91e63afba67acf19b1f3ac",
@@ -11302,7 +11736,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "67ccb1806f8ee607395a1cc1f1c0688e",
@@ -11315,7 +11749,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "ffcb56a9ee321aa739f9cea9f64eacc9",
@@ -11328,7 +11762,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
+      "fetched_at": "2026-12-08T21:50:30.484182+00:00"
     },
     {
       "id": "a76f6fd96382a8e8b1c53dba4dd74e0a",
@@ -11447,7 +11881,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:51.689519+00:00"
+      "fetched_at": "2026-12-08T21:48:28.360845+00:00"
     },
     {
       "id": "8b4ae79e0e16f38594ca2ed82d4b9b24",
@@ -11526,7 +11960,7 @@
       "topics": [
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:40:18.477735+00:00"
+      "fetched_at": "2026-12-08T21:49:25.243535+00:00"
     },
     {
       "id": "a435048ffed67a535db7dac3fe0b8da4",
@@ -11539,7 +11973,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:16.157757+00:00"
+      "fetched_at": "2026-12-08T21:50:07.917197+00:00"
     },
     {
       "id": "fc44950d23ee615f0c07bf605bf412d0",
@@ -11552,7 +11986,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:26.045899+00:00"
+      "fetched_at": "2026-12-08T21:49:39.799017+00:00"
     },
     {
       "id": "77adc319c50d181c5ae98b14a306761d",
@@ -11565,7 +11999,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:25.577906+00:00"
+      "fetched_at": "2026-12-08T21:50:09.472547+00:00"
     },
     {
       "id": "e789d8fca622af567213cb5b72f473ce",
@@ -11593,7 +12027,7 @@
         "Menopausa",
         "Brain Fog"
       ],
-      "fetched_at": "2026-12-07T23:40:13.590623+00:00"
+      "fetched_at": "2026-12-08T21:49:21.901307+00:00"
     },
     {
       "id": "2eac2d336f6e0ee4b0e0874d38f0e117",
@@ -11622,7 +12056,7 @@
         "Perimenopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:14.941925+00:00"
+      "fetched_at": "2026-12-08T21:50:06.669538+00:00"
     },
     {
       "id": "c1f51f90c045864da33d75d98d9b4bfa",
@@ -11635,7 +12069,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:27.915142+00:00"
+      "fetched_at": "2026-12-08T21:50:21.520139+00:00"
     },
     {
       "id": "e482815f4d975dcd80596d9bee1bceac",
@@ -11730,7 +12164,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.681382+00:00"
+      "fetched_at": "2026-12-08T21:50:11.052039+00:00"
     },
     {
       "id": "0723c13bca21fae683e552e9b444a466",
@@ -11758,7 +12192,7 @@
         "Perimenopausa",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:39:56.939559+00:00"
+      "fetched_at": "2026-12-08T21:48:43.104348+00:00"
     },
     {
       "id": "3a81316e89b348edf4408f7587843138",
@@ -11773,7 +12207,7 @@
         "Perimenopausa",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:39:56.939771+00:00"
+      "fetched_at": "2026-12-08T21:48:43.104532+00:00"
     },
     {
       "id": "bf44f44bf8d5601df21b33669deaf70a",
@@ -11799,7 +12233,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:41:25.577847+00:00"
+      "fetched_at": "2026-12-08T21:50:09.472502+00:00"
     },
     {
       "id": "161492840ffdc365366196e51c79badd",
@@ -11839,7 +12273,7 @@
         "Endometriose",
         "Terapia Hormonal"
       ],
-      "fetched_at": "2026-12-07T23:41:25.576861+00:00"
+      "fetched_at": "2026-12-08T21:50:09.471675+00:00"
     },
     {
       "id": "25da4a479149a587602ae9c9fa85c971",
@@ -11854,7 +12288,7 @@
         "Estradiol",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:14.941542+00:00"
+      "fetched_at": "2026-12-08T21:50:06.669216+00:00"
     },
     {
       "id": "299f88224c1553119e9afad693595656",
@@ -11867,7 +12301,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:39:28.680860+00:00"
+      "fetched_at": "2026-12-08T21:48:12.752729+00:00"
     },
     {
       "id": "da5b2bffa41ce08a0bec02541901453f",
@@ -11945,7 +12379,7 @@
       "topics": [
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:41:42.138659+00:00"
+      "fetched_at": "2026-12-08T21:50:34.267598+00:00"
     },
     {
       "id": "9f5d1f419f912aec0e2f73224ceb4fdd",
@@ -11999,7 +12433,7 @@
         "Endometriose",
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:39:02.395334+00:00"
+      "fetched_at": "2026-12-08T21:48:03.077745+00:00"
     },
     {
       "id": "dfa04573d7838c97047349466d23bfe9",
@@ -12013,7 +12447,7 @@
         "Lipedema",
         "Tirzepatida"
       ],
-      "fetched_at": "2026-12-07T23:41:27.914621+00:00"
+      "fetched_at": "2026-12-08T21:50:21.519690+00:00"
     },
     {
       "id": "916e0368ea4b1857ec6b610f4f50073e",
@@ -12080,7 +12514,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.681573+00:00"
+      "fetched_at": "2026-12-08T21:50:11.052181+00:00"
     },
     {
       "id": "3f87d19d9b978ea873237d5c2208532b",
@@ -12096,7 +12530,7 @@
         "Brain Fog",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-06T18:36:46.650020+00:00"
+      "fetched_at": "2026-12-08T21:48:03.983665+00:00"
     },
     {
       "id": "4bf15c41759591bb019046ba7614025e",
@@ -12136,7 +12570,7 @@
         "Brain Fog",
         "Cérebro Feminino"
       ],
-      "fetched_at": "2026-12-07T23:39:11.696216+00:00"
+      "fetched_at": "2026-12-08T21:48:09.812935+00:00"
     },
     {
       "id": "3b037e4a7b9959edfb64f9069ab98f15",
@@ -12163,7 +12597,7 @@
         "Terapia Hormonal",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:26.049312+00:00"
+      "fetched_at": "2026-12-08T21:49:39.801849+00:00"
     },
     {
       "id": "6032e5ecdb085b7bda86b78632cacb2c",
@@ -12189,7 +12623,7 @@
       "topics": [
         "Estradiol"
       ],
-      "fetched_at": "2026-12-07T23:40:18.477355+00:00"
+      "fetched_at": "2026-12-08T21:49:25.243254+00:00"
     },
     {
       "id": "e2acc56f8727c176169a36fcdf9d2f3b",
@@ -12202,7 +12636,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:40:07.023373+00:00"
+      "fetched_at": "2026-12-08T21:49:14.791641+00:00"
     },
     {
       "id": "2dade59bd771a4e50f2fa05c72877cc7",
@@ -12222,7 +12656,7 @@
         "Cérebro Feminino",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:31.204614+00:00"
+      "fetched_at": "2026-12-08T21:50:24.140985+00:00"
     },
     {
       "id": "3db47c312a4aa12daf13576e58f8c6fb",
@@ -12237,7 +12671,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:41:40.076884+00:00"
+      "fetched_at": "2026-12-08T21:50:33.350409+00:00"
     },
     {
       "id": "208fd11d43019d17a05b1ef6e8da0f1a",
@@ -12359,7 +12793,7 @@
         "Testosterona",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:26.046645+00:00"
+      "fetched_at": "2026-12-08T21:49:39.799612+00:00"
     },
     {
       "id": "660c4d232ea23eca50253730c119ddaa",
@@ -12372,7 +12806,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:41:26.681506+00:00"
+      "fetched_at": "2026-12-08T21:50:11.052137+00:00"
     },
     {
       "id": "b942141d40e4b8d5e7b133638afffcee",
@@ -12386,7 +12820,7 @@
         "Menopausa",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:26.046135+00:00"
+      "fetched_at": "2026-12-08T21:49:39.799208+00:00"
     },
     {
       "id": "176d777ac94cf23ad5946694c58858ac",
@@ -12400,7 +12834,7 @@
         "Menopausa",
         "Perimenopausa"
       ],
-      "fetched_at": "2026-12-07T23:39:56.939327+00:00"
+      "fetched_at": "2026-12-08T21:48:43.104161+00:00"
     },
     {
       "id": "a362c5edcb7beb51e373be0cd7224e56",
@@ -12426,7 +12860,7 @@
       "topics": [
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:39:28.677061+00:00"
+      "fetched_at": "2026-12-08T21:48:12.749729+00:00"
     },
     {
       "id": "919d6778f16cf8346bbc54fd17573853",
@@ -12560,7 +12994,7 @@
         "Perimenopausa",
         "Sono em Mulheres"
       ],
-      "fetched_at": "2026-12-07T23:41:14.946718+00:00"
+      "fetched_at": "2026-12-08T21:50:06.673338+00:00"
     },
     {
       "id": "5f2abd136aada8e742bdea077b64cb58",
@@ -12628,7 +13062,7 @@
       "topics": [
         "Lipedema"
       ],
-      "fetched_at": "2026-12-07T23:38:45.589153+00:00"
+      "fetched_at": "2026-12-08T21:47:51.601799+00:00"
     },
     {
       "id": "d2bb8c53c2f19c952bdfdfe851eda10d",
@@ -12739,7 +13173,7 @@
         "Estradiol",
         "Progesterona"
       ],
-      "fetched_at": "2026-12-07T23:40:13.590800+00:00"
+      "fetched_at": "2026-12-08T21:49:21.901454+00:00"
     },
     {
       "id": "4afb678b20d92a3a3fde7d7f49d40bc0",
@@ -12859,7 +13293,7 @@
       "topics": [
         "Adenomiose"
       ],
-      "fetched_at": "2026-12-07T23:38:49.584653+00:00"
+      "fetched_at": "2026-12-08T21:48:00.158340+00:00"
     },
     {
       "id": "e148cdc65ca362d01e4c334ea56d2d08",
@@ -12913,7 +13347,7 @@
       "topics": [
         "Menopausa"
       ],
-      "fetched_at": "2026-12-07T23:41:42.138659+00:00"
+      "fetched_at": "2026-12-08T21:50:34.267598+00:00"
     },
     {
       "id": "aa573044c26a91779178203335a7b7a9",
@@ -12980,7 +13414,7 @@
       "topics": [
         "Endometriose"
       ],
-      "fetched_at": "2026-12-07T23:38:28.793841+00:00"
+      "fetched_at": "2026-12-08T21:47:39.174452+00:00"
     },
     {
       "id": "611ac45420e4c2d3c43639f08a8d42ca",
@@ -13024,438 +13458,6 @@
         "Cérebro Feminino"
       ],
       "fetched_at": "2026-10-29T16:40:50.793962+00:00"
-    },
-    {
-      "id": "ada9cac83770edc5089cfb615d8b4287",
-      "title": "Neuropelveology in Endometriosis: Pain Mechanisms, Diagnostic Implications, and Surgical Decision-Making",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42941690/",
-      "source": "PubMed",
-      "summary": "Journal of clinical medicine · Gabriela CH, Loza López EC, Bautista Gonzalez MF et al.",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Endometriose"
-      ],
-      "fetched_at": "2026-11-16T20:03:27.621133+00:00"
-    },
-    {
-      "id": "ede69d3e0cbfc9a6b4c0edf4d73404d9",
-      "title": "The Interplay Between Oophorectomy and Alzheimer's Disease: A Narrative Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42942573/",
-      "source": "PubMed",
-      "summary": "Alzheimer's disease (AD) is the leading cause of dementia worldwide and affects women more frequently than men. Although age remains the main risk factor, reproductive aging and changes in ovarian hormone exposure may also contribute to this difference. Premenopausal bilateral oophorectomy causes an abrupt loss of ovarian hormones, including estradiol, progesterone, and testosterone, and several o",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Menopausa",
-        "Terapia Hormonal",
-        "Estradiol",
-        "Testosterona",
-        "Progesterona",
-        "Brain Fog"
-      ],
-      "fetched_at": "2026-12-07T23:40:26.044821+00:00"
-    },
-    {
-      "id": "4d311900d5fcd3a8b283042c354c772d",
-      "title": "Testosterone Impairs Endometrial Receptivity Markers and Trophoblast Spheroid Attachment In Vitro: Reversal by Flutamide in a Model of Polyendocrine Metabolic Ovarian Syndrome",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42939628/",
-      "source": "PubMed",
-      "summary": "Polyendocrine metabolic ovarian syndrome (PMOS; previously termed polycystic ovary syndrome, PCOS) is a multi-faceted reproductive and endocrinological condition that affects approximately 10% of women of reproductive age. It is typically characterised by chronic anovulation and elevated levels of the androgen testosterone, which have been linked to reduced implantation rates and fertility outcome",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Testosterona"
-      ],
-      "fetched_at": "2026-10-29T16:41:29.171999+00:00"
-    },
-    {
-      "id": "8d43936fde39b5e4063e9b9b078ee496",
-      "title": "Clear cell carcinoma of the uterine corpus arising in long-standing adenomyosis after menopause: a case report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42960248/",
-      "source": "PubMed",
-      "summary": "Clear cell carcinoma arising from ovarian endometrioma is well documented; however, its origin from uterine adenomyosis is exceptionally rare. A 60-year-old postmenopausal woman with long-standing adenomyosis and no gynecologic follow-up for approximately 10 years presented with a 7 cm pelvic mass detected on routine health screening. Magnetic resonance imaging revealed an intramural mass with mix",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Menopausa",
-        "Adenomiose"
-      ],
-      "fetched_at": "2026-12-07T23:39:02.397854+00:00"
-    },
-    {
-      "id": "ec9c3de045280e523d08c2fa40fe649d",
-      "title": "Estrogen Receptor-Mediated Effects of a Phytoestrogen-Rich Soy-Based Diet on Metabolic Health Following Ovariectomy in Aged Mice",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42943022/",
-      "source": "PubMed",
-      "summary": "Loss of ovarian hormones leads to obesity and insulin resistance (IR), increasing the risk of cardiovascular and metabolic diseases. We previously showed that aged female ERa knockout (αKO) and ERb knockout (βKO) mice differentially respond to ovariectomy, with a greater adverse metabolic response in βKO mice. We later showed that young ovariectomized (OVX) βKO mice were somewhat resistant to exer",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Estradiol"
-      ],
-      "fetched_at": "2026-12-07T23:41:34.131915+00:00"
-    },
-    {
-      "id": "c957913296d08316af780d69fe9bfa8a",
-      "title": "Longitudinal trajectories of menopausal symptoms in women receiving endocrine therapy for breast cancer compared with natural menopause",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42962501/",
-      "source": "PubMed",
-      "summary": "BackgroundEndocrine therapy (ETx) for hormone receptor-positive breast cancer frequently induces menopausal symptoms that may compromise treatment adherence. However, longitudinal symptom trajectories compared with natural menopause remain unclear.MethodsThis longitudinal study included 5734 women from two prospective cohorts: 2583 women with breast cancer from the Breast Cancer Information Grand ",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Menopausa"
-      ],
-      "fetched_at": "2026-12-07T23:40:13.589967+00:00"
-    },
-    {
-      "id": "018b7786c4ca5b459fbc927bd6c4cde1",
-      "title": "Sandwich-structured PVDF/protein piezoelectric hydrogel regulates osteogenesis and adipogenesis through glycerophospholipid metabolism in osteoporotic inflammatory bone defects",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42953339/",
-      "source": "PubMed",
-      "summary": "Osteoporosis can occur when age-related ovarian dysfunction leads to estrogen deficiency. When bone mineral content decreases, fragile bones are susceptible to bone defects. This estrogen deficiency causes differentiation of mesenchymal cells to shift towards adipogenesis and reduced osteogenesis, which culminates in nonunion. With the potential to modulate cell differentiation, electrical stimula",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Estradiol"
-      ],
-      "fetched_at": "2026-11-26T19:28:57.756190+00:00"
-    },
-    {
-      "id": "493b09e05ab9631362f35dd61129ff61",
-      "title": "Exploring associations between testosterone and cardiovascular disease in females: A systematic review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42966082/",
-      "source": "PubMed",
-      "summary": "There are increasingly recognised yet modestly understood sex-based differences in cardiovascular physiology, implicating endogenous sex hormones in cardiovascular disease aetiology. However, the role of androgens in female cardiovascular disease risk remains unclear. Therefore, this systematic review examined associations between endogenous testosterone concentrations and cardiovascular disease i",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Menopausa",
-        "Testosterona"
-      ],
-      "fetched_at": "2026-12-07T23:39:53.376325+00:00"
-    },
-    {
-      "id": "b547169cc2098e50f2a1be2575480605",
-      "title": "Rare adipose disorders: a review of clinical presentation, pathophysiology, and management with illustrative case series",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42997034/",
-      "source": "PubMed",
-      "summary": "Rare adipose disorders are abnormal subcutaneous adipose tissue diseases that present as a spectrum of soft tissue abnormalities that may be encountered by plastic surgeons. Presentation ranges from distinct subcutaneous masses in characteristic distributions in the body to large generalized fatty deposits. It is imperative to recognize these rare adipose disorders, as they are typically refractor",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Lipedema"
-      ],
-      "fetched_at": "2026-12-07T23:40:18.480240+00:00"
-    },
-    {
-      "id": "008430f926d4cdb8c64510f669952bc2",
-      "title": "Comparative effectiveness of GnRH antagonist, mild stimulation, and PPOS protocols in POSEIDON groups 3 and 4: a retrospective cohort study with entropy balancing",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42984641/",
-      "source": "PubMed",
-      "summary": "BackgroundPatients classified as POSEIDON groups 3 and 4 have diminished ovarian reserve and predicted poor ovarian response. Although GnRH antagonist, mild stimulation, and progestin-primed ovarian stimulation (PPOS) protocols are widely used, direct comparative evidence from homogeneous cohorts remains limited.MethodsThis retrospective cohort study included 592 first IVF cycles (GnRH antagonist:",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Progesterona"
-      ],
-      "fetched_at": "2026-12-07T23:40:26.048816+00:00"
-    },
-    {
-      "id": "591e49cdaa8bed223beca3c39c6b6140",
-      "title": "Abdominal wall clear cell carcinoma arising on cesarean-scar endometriosis: a case report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43006091/",
-      "source": "PubMed",
-      "summary": "IntroductionClear cell carcinoma (CCC) arising from abdominal wall endometriosis (AWE) is an exceptionally rare malignancy, most often developing years after a cesarean section. Because of its nonspecific presentation and the limited published experience, diagnosis is frequently delayed and optimal management remains undefined.Case presentationA 48-year-old woman with a history of cesarean section",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Endometriose"
-      ],
-      "fetched_at": "2026-11-19T18:56:43.267523+00:00"
-    },
-    {
-      "id": "c280398462cb9a72e0847bc8abfe4b4a",
-      "title": "Benign appendiceal intussusception masquerading as caecal carcinoma intraoperatively in an adolescent male: a case report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43006063/",
-      "source": "PubMed",
-      "summary": "IntroductionAppendiceal intussusception is a rare phenomenon that can mimic acute appendicitis, ileocecal intussusception, and even cecal malignancy, both clinically and intraoperatively. It becomes more difficult to recognize when the appendix is not seen on exploration.Case presentationA 17-year-old man presented with 4 days of right iliac fossa pain, nausea and vomiting, anorexia, and 3 weeks o",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Endometriose"
-      ],
-      "fetched_at": "2026-11-19T18:56:43.268091+00:00"
-    },
-    {
-      "id": "7682d98cbcb8e93fe191f36430416b57",
-      "title": "Evaluating the NLRP3 inflammasome in chemotherapy-induced cognitive impairment: A multi-timepoint study of methotrexate and 5-fluorouracil in female rats",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42906859/",
-      "source": "PubMed",
-      "summary": "Chemotherapy-induced cognitive impairment (CICI) affects many cancer survivors, who often report cognitive difficulties during and/or after treatment that reduce quality of life. While the exact mechanisms that underlie CICI are unclear, neuroinflammation is widely proposed to contribute. One candidate mediator is the nucleotide-binding domain leucine-rich repeat and pyrin domain containing recept",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Cérebro Feminino"
-      ],
-      "fetched_at": "2026-12-04T18:51:37.421760+00:00"
-    },
-    {
-      "id": "d735f8b17eeb1adfb88f3e6a4af15fa3",
-      "title": "Sex-divergent neurovascular and cognitive effects of chronic cerebral hypoperfusion",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42901262/",
-      "source": "PubMed",
-      "summary": "Chronic cerebral hypoperfusion is the leading risk factor for the development of vascular dementia and is associated with white matter damage and cognitive impairment. Here, we assessed sex differences in vascular and neural pathology and cognitive impairment in the asymmetric carotid arterial stenosis (ACAS) mouse model of chronic cerebral hypoperfusion. Thirty days of ACAS significantly reduced ",
-      "image": null,
-      "published": "2026-10-21T00:00:00+00:00",
-      "topics": [
-        "Cérebro Feminino"
-      ],
-      "fetched_at": "2026-12-07T23:40:55.062785+00:00"
-    },
-    {
-      "id": "9ac823322dac945f6920c9b603468296",
-      "title": "AI-powered virtual reality could help women manage menopause symptoms",
-      "url": "https://www.news-medical.net/news/20261020/AI-powered-virtual-reality-could-help-women-manage-menopause-symptoms.aspx",
-      "source": "News Medical Menopause News Feed",
-      "summary": "Cognitive behavioral therapy (CBT) has proven effective in managing a number of menopause symptoms, including hot flashes, insomnia, depression, and sexual dysfunction.",
-      "image": "https://www.news-medical.net/image-handler/picture/2019/5/futuristic_techno_design_on_background_of_supercomputer_data_center_-_Image_-_Timofeev_Vladimir_M1_402c068791b640469e416c4f55d84afe-620x480.jpg",
-      "published": "2026-10-20T06:07:01+00:00",
-      "topics": [
-        "Menopausa",
-        "Sono em Mulheres"
-      ],
-      "fetched_at": "2026-10-29T16:42:35.911420+00:00"
-    },
-    {
-      "id": "2fd33b16fcc3a984fcbee3dc7c31e47f",
-      "title": "Study explores potential breast cancer benefits of neurokinin receptor antagonists",
-      "url": "https://www.news-medical.net/news/20261020/Study-explores-potential-breast-cancer-benefits-of-neurokinin-receptor-antagonists.aspx",
-      "source": "News Medical Menopause News Feed",
-      "summary": "Neurokinin receptor (NKR) antagonists are already widely used for treating menopausal hot flashes, representing a highly effective nonhormone treatment.",
-      "image": "https://www.news-medical.net/images/tags/TagImage-1039-45840826385648151818-620x480.jpg",
-      "published": "2026-10-20T06:03:29+00:00",
-      "topics": [
-        "Menopausa"
-      ],
-      "fetched_at": "2026-10-27T15:47:52.181904+00:00"
-    },
-    {
-      "id": "10a371c4c87e8f5b12ebeace0a2010af",
-      "title": "Physical activity linked to fewer perimenopause symptoms, global study finds",
-      "url": "https://www.news-medical.net/news/20261020/Physical-activity-linked-to-fewer-perimenopause-symptoms-global-study-finds.aspx",
-      "source": "News Medical Menopause News Feed",
-      "summary": "Regular physical activity results in numerous health benefits. It has been shown to improve sleep, lower blood pressure, and reduce anxiety, while also building muscle, strengthening bones, and helping to control weight.",
-      "image": "https://www.news-medical.net/image-handler/picture/2014/7/Physical_Activity-620x480.jpg",
-      "published": "2026-10-20T05:56:30+00:00",
-      "topics": [
-        "Menopausa",
-        "Perimenopausa"
-      ],
-      "fetched_at": "2026-10-27T15:47:52.181965+00:00"
-    },
-    {
-      "id": "2f023237e39a144cfa3be3f8813a1fa8",
-      "title": "Hormone therapy linked to more frequent and longer-lasting migraines",
-      "url": "https://www.news-medical.net/news/20261020/Hormone-therapy-linked-to-more-frequent-and-longer-lasting-migraines.aspx",
-      "source": "News Medical Menopause News Feed",
-      "summary": "Migraines are estimated to affect 10% to 29% of women during the menopause transition, when migraines often worsen and become more frequent, especially during perimenopause.",
-      "image": "https://www.news-medical.net/image-handler/picture/2014/7/Migraine-620x480.jpg",
-      "published": "2026-10-20T05:42:37+00:00",
-      "topics": [
-        "Menopausa",
-        "Perimenopausa"
-      ],
-      "fetched_at": "2026-10-26T16:36:31.255020+00:00"
-    },
-    {
-      "id": "5ab64ce85be2eb197bab717fb647e210",
-      "title": "Premature menopause linked to higher heart disease risk and insulin levels",
-      "url": "https://www.news-medical.net/news/20261020/Premature-menopause-linked-to-higher-heart-disease-risk-and-insulin-levels.aspx",
-      "source": "News Medical Menopause News Feed",
-      "summary": "Premature menopause is associated with an increased risk of several long-term health problems due to estrogen deficiency.",
-      "image": "https://www.news-medical.net/image-handler/picture/2017/1/image_(6)_1b78fec41a5143afb6e7b9ad317023d2-620x480.jpg",
-      "published": "2026-10-20T05:36:56+00:00",
-      "topics": [
-        "Menopausa",
-        "Estradiol"
-      ],
-      "fetched_at": "2026-10-26T16:36:31.255102+00:00"
-    },
-    {
-      "id": "93ee044b17a71a77614bafda02bf0fd4",
-      "title": "Menopause-related psychological burdens may push women to leave jobs",
-      "url": "https://www.news-medical.net/news/20261020/Menopause-related-psychological-burdens-may-push-women-to-leave-jobs.aspx",
-      "source": "News Medical Menopause News Feed",
-      "summary": "Turnover related to menopause has become a critical global socioeconomic challenge, affecting female career longevity and organizational productivity.",
-      "image": "https://www.news-medical.net/image-handler/picture/2017/1/HEALTHCARE_shutterstock_493063267_99928a5e003043f896998f01b025b9f6-620x480.jpg",
-      "published": "2026-10-20T05:34:04+00:00",
-      "topics": [
-        "Menopausa"
-      ],
-      "fetched_at": "2026-10-25T14:10:16.977905+00:00"
-    },
-    {
-      "id": "9d75131242cd22b1764667d4c2ebd3f7",
-      "title": "Transdermal nitroglycerin patches show potential for managing menopausal hot flashes",
-      "url": "https://www.news-medical.net/news/20261020/Transdermal-nitroglycerin-patches-show-potential-for-managing-menopausal-hot-flashes.aspx",
-      "source": "News Medical Menopause News Feed",
-      "summary": "Hot flashes are the most frequent symptom of perimenopause and menopause, affecting 75% to 85% of women. In recent years, there has been a spike in the number of nonhormone options for managing hot flashes.",
-      "image": "https://www.news-medical.net/image-handler/picture/2019/5/Healthcare_And_Medicine._Doctor_using_a_digital_tablet_-_Image_-_Guschenkova_A1_14afefde12364a83aaf8be3c6b02d345-620x480.jpg",
-      "published": "2026-10-20T05:30:17+00:00",
-      "topics": [
-        "Menopausa",
-        "Perimenopausa"
-      ],
-      "fetched_at": "2026-10-25T14:10:16.977985+00:00"
-    },
-    {
-      "id": "d1aecabc5dd840c44f23439af3d1f0ce",
-      "title": "Vaginal estrogen use may be associated with perioperative hip fracture complications",
-      "url": "https://www.news-medical.net/news/20261020/Vaginal-estrogen-use-may-be-associated-with-perioperative-hip-fracture-complications.aspx",
-      "source": "News Medical Menopause News Feed",
-      "summary": "Postmenopausal women are at greater risk for multiple health issues, such as hip fractures and urinary tract infections (UTIs), due to estrogen loss.",
-      "image": "https://www.news-medical.net/image-handler/picture/2019/5/Surgeon%2c_surgical_doctor%2c_anesthetist_or_anesthesiologist_holding_patient%27s_hand_-_Chinnapong_M2_1eb89bd1bcf4428d8f9298d073d9bfcc-620x480.jpg",
-      "published": "2026-10-20T05:24:01+00:00",
-      "topics": [
-        "Menopausa",
-        "Estradiol"
-      ],
-      "fetched_at": "2026-10-22T14:55:55.419954+00:00"
-    },
-    {
-      "id": "05b9b060ff64196becb61fe9433f6658",
-      "title": "Management of Menopausal Symptoms",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42896186/",
-      "source": "PubMed",
-      "summary": "Annals of internal medicine · Laine C, Qaseem A, Turner BJ",
-      "image": null,
-      "published": "2026-10-20T00:00:00+00:00",
-      "topics": [
-        "Menopausa"
-      ],
-      "fetched_at": "2026-10-24T13:52:37.329455+00:00"
-    },
-    {
-      "id": "d2145eb819c24a0459a7f2036b2d19e2",
-      "title": "Beyond the pelvis: redefining endometriosis as a systemic inflammatory disorder. A systematic review and meta-analysis",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42901254/",
-      "source": "PubMed",
-      "summary": "Autoimmunity reviews · Zheng SH, Gao SJ, Cai JJ et al.",
-      "image": null,
-      "published": "2026-10-20T00:00:00+00:00",
-      "topics": [
-        "Endometriose"
-      ],
-      "fetched_at": "2026-11-11T17:45:31.255481+00:00"
-    },
-    {
-      "id": "df311a50de865de3c5669958d20cfcb5",
-      "title": "Reversible Camptocormia Secondary to Deep Infiltrating Endometriosis: A Treatable Non-Neurological Cause",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42900624/",
-      "source": "PubMed",
-      "summary": "Movement disorders clinical practice · Lee J, Ko PW",
-      "image": null,
-      "published": "2026-10-20T00:00:00+00:00",
-      "topics": [
-        "Endometriose"
-      ],
-      "fetched_at": "2026-10-26T16:34:25.980445+00:00"
-    },
-    {
-      "id": "5e62820063b134be7356dd4391449e50",
-      "title": "\"A Minefield for the Novice\": Australian Women's Experiences Seeking Health Information Online About Perimenopause",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42902596/",
-      "source": "PubMed",
-      "summary": "During perimenopause, many women experience psychological and physiological symptoms that can seriously impact quality of life and future health. However, they report challenges accessing appropriate information and medical support, likely exacerbated by clinician knowledge gaps, stigma, and a persistent lack of research, consistent with a documented pattern of structural sexism in health systems.",
-      "image": null,
-      "published": "2026-10-20T00:00:00+00:00",
-      "topics": [
-        "Menopausa",
-        "Perimenopausa"
-      ],
-      "fetched_at": "2026-11-11T17:44:53.568414+00:00"
-    },
-    {
-      "id": "c7b586e2e81925411b907f976f141bc9",
-      "title": "Bothersome VMS associated with menopause: a survey of the impact on women and their partners in the United States",
-      "url": "https://doi.org/10.1097/gme.0000000000002911",
-      "source": "Menopause",
-      "summary": "Objectives: To investigate the impact of vasomotor symptoms (VMS) on women going through menopause and their partners, and the anticipated gaps in these perceptions. Methods: Noninterventional, online surveys (May-June 2024) of women with VMS in the United States and their partners. Surveys were similar, but not identical, to allow comparisons of perspectives. No personally identifiable informatio",
-      "image": null,
-      "published": "2026-10-20T00:00:00+00:00",
-      "topics": [
-        "Menopausa"
-      ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
-    },
-    {
-      "id": "90020ebd67ca641687c7cd9d480baa82",
-      "title": "Natural, clean, yet still allergenic: contact allergen burden in vulvar soothing products",
-      "url": "https://doi.org/10.1097/gme.0000000000002935",
-      "source": "Menopause",
-      "summary": "Objectives: To characterize the prevalence of contact allergens in over-the-counter nonhormonal vulvar soothing products and determine whether common marketing claims identify products with lower allergen burden. Methods: A cross-sectional analysis of externally applied vulvar soothing products sold through major US retailers was performed. Ingredients were compared with the North American Contact",
-      "image": null,
-      "published": "2026-10-20T00:00:00+00:00",
-      "topics": [
-        "Menopausa"
-      ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
-    },
-    {
-      "id": "f083bcce69604e652f93664b44c2945b",
-      "title": "Lifestyle factors associated with hot flash frequency and daily interference: highlighting the role of sleep quality, diet quality and physical activity",
-      "url": "https://doi.org/10.1097/gme.0000000000002899",
-      "source": "Menopause",
-      "summary": "Objective: To examine associations of lifestyle and demographic factors with hot flash frequency (HFF) and hot flash–related daily interference (HFRDI) in a multicultural Australian convenience sample. The study fills an evidence gap by investigating how lifestyle factors interact with ethnicity and self-reported menopausal status in Australia’s diverse population, an area with limited prior resea",
-      "image": null,
-      "published": "2026-10-20T00:00:00+00:00",
-      "topics": [
-        "Menopausa",
-        "Perimenopausa",
-        "Sono em Mulheres"
-      ],
-      "fetched_at": "2026-12-07T23:41:37.474602+00:00"
-    },
-    {
-      "id": "d4348ca86b8d7fc3be3c28b674051871",
-      "title": "Oxidative Stress in Female Reproductive Health and Infertility: Mechanisms, Biomarkers, Therapeutic Interventions",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42900601/",
-      "source": "PubMed",
-      "summary": "Lay summaryInfertility is defined by the World Health Organization as the inability to achieve pregnancy after one year of regular, unprotected sexual intercourse. Female infertility can result from problems with ovulation, hormone imbalances, endometriosis, blocked fallopian tubes, and poor egg quality. One factor linked to these conditions is oxidative stress, which occurs when harmful molecules",
-      "image": null,
-      "published": "2026-10-20T00:00:00+00:00",
-      "topics": [
-        "Endometriose"
-      ],
-      "fetched_at": "2026-10-24T13:51:58.277340+00:00"
-    },
-    {
-      "id": "92a4a3fa5afb0a6a649ed401d679f268",
-      "title": "Reproductive effects of statin exposure in female rodents: a systematic review and meta-analysis",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42900000/",
-      "source": "PubMed",
-      "summary": "Statins are the main medications prescribed to improve lipid profiles and avoid cardiovascular risks in humans. Preclinical studies have shown that statins may impair male reproduction; however, their effects on female reproduction remain unclear. This study conducted a systematic review of the literature regarding preclinical primary studies that assessed female reproductive outcomes in rodent mo",
-      "image": null,
-      "published": "2026-10-20T00:00:00+00:00",
-      "topics": [
-        "Endometriose"
-      ],
-      "fetched_at": "2026-10-23T14:42:25.151256+00:00"
-    },
-    {
-      "id": "2c878a4d8f0abe982ee4c9188c51c94a",
-      "title": "The ovaries of transgender men indicate effects of testosterone treatment on the ovarian stroma without changes in non-growing follicle density",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42900507/",
-      "source": "PubMed",
-      "summary": "The ovarian stroma surrounds ovarian follicles and provides a supportive microenvironment during follicle quiescence and subsequent growth. In this study, we investigated the effect of testosterone exposure on human ovarian stromal composition, specifically collagen and elastin content and stromal cell density (SCD), and its relationship with non-growing follicle density (NGFD). Whole ovaries were",
-      "image": null,
-      "published": "2026-10-20T00:00:00+00:00",
-      "topics": [
-        "Testosterona"
-      ],
-      "fetched_at": "2026-10-29T16:40:50.794692+00:00"
     }
   ]
 }
